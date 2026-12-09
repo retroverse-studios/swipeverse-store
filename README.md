@@ -89,3 +89,7 @@ node scripts/validate.mjs
 Checks structure (card shape, stat effects within ±50, branch jumps in range)
 and content policy (no external URLs except allowlisted image hosts, size
 limits). The same checks run in CI on every PR.
+
+## How it is made
+
+The store is part of SwipeVerse, which Michael Borck directs. Generative AI models were used all through its development, for brainstorming, for trying out versions, and for writing most of the code, the catalogue entries and the text. He reviews and approves what is published.
