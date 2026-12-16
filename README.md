@@ -102,6 +102,8 @@ node ../swipeverse/scripts/test-decks.mjs catalog/decks.json catalog/realities.j
 `quality/known.json` lists decks released before the tester that still fail. A deck
 comes off the list when it is fixed. A gentle teaching deck may go on it, with the reason.
 
-## How it is made
+## Who made this, and how
 
-The store is part of SwipeVerse, which Michael Borck directs. Generative AI models were used all through its development, for brainstorming, for trying out versions, and for writing most of the code, the catalogue entries and the text. He reviews and approves what is published.
+The store is part of SwipeVerse, which I, Michael Borck, direct. Generative AI models wrote most of the code, the catalog entries and the text, and made the art. I review, edit and approve what is published. [`AI-USE.md`](AI-USE.md) says which parts the models made and how the work is checked.
+
+More of what I make this way is at [2600.retroverse.studio](https://2600.retroverse.studio/) and [worlds.retroverse.studio](https://worlds.retroverse.studio/), and I wrote about the method in [*Design the Game, Direct the AI*](https://michael-borck.github.io/design-the-game-direct-ai/).
