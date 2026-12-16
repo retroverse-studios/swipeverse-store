@@ -25,7 +25,7 @@ Decks sent in by other people belong to them. How they made a deck is theirs to 
 ## How the work is checked
 
 - I check decks by playing them. Decks that the tester found unfair are being fixed one at a time, and I play each one before its new version goes live. I do not review the code line by line; the automated checks below do that job.
-- The [deck tester](https://github.com/retroverse-studios/swipeverse/blob/main/quality/README.md) checks that every deck can be won and lost, and is not far too easy or too harsh. [`quality/known.json`](quality/known.json) lists the released decks that do not pass yet.
+- The [deck tester](https://github.com/retroverse-studios/swipeverse/blob/main/quality/README.md) checks that every deck can be won and lost, and is not far too easy or too harsh. [`quality/known.json`](quality/known.json) lists any released decks that do not pass yet.
 - A script checks every catalog entry for its structure and the content rules. Both run on every change.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/swipeverse-store/issues) or send a pull request.

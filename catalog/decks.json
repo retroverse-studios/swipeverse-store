@@ -7,11 +7,11 @@
       {
         "prompt": "The palace burns behind you. A grizzled guardsman drags you through the sewer gate as bells toll the false king's coronation. 'Ride hard, or ride never, my liege.'",
         "leftChoice": {
-          "text": "Flee at once, taking only the guardsman",
+          "text": "Flee at once and save the guardsman's life",
           "effects": {
-            "Power": -10,
-            "Wealth": -5,
-            "People": 5,
+            "Power": -8,
+            "Wealth": -8,
+            "People": 8,
             "Knowledge": 0
           },
           "nextCardIndex": 1
@@ -19,10 +19,10 @@
         "rightChoice": {
           "text": "Delay to grab the royal seal from the vault",
           "effects": {
-            "Power": 10,
-            "Wealth": 10,
-            "People": -5,
-            "Knowledge": 5
+            "Power": 12,
+            "Wealth": 8,
+            "People": -8,
+            "Knowledge": 0
           },
           "nextCardIndex": 2
         },
@@ -34,20 +34,20 @@
         "leftChoice": {
           "text": "Beg shelter at a farmhouse, revealing nothing",
           "effects": {
-            "Power": -5,
+            "Power": -8,
             "Wealth": 0,
             "People": 10,
-            "Knowledge": -5
+            "Knowledge": -6
           },
           "nextCardIndex": 3
         },
         "rightChoice": {
           "text": "Seek the provincial capital and old allies",
           "effects": {
-            "Power": 5,
-            "Wealth": -5,
-            "People": -5,
-            "Knowledge": 10
+            "Power": 8,
+            "Wealth": -8,
+            "People": 0,
+            "Knowledge": 8
           },
           "nextCardIndex": 4
         },
@@ -57,24 +57,24 @@
       {
         "prompt": "A caravan merchant recognizes the seal you carry. 'The heir lives! Gold buys silence, gold buys blades. I have both — for a price.'",
         "leftChoice": {
+          "text": "Refuse; debts to merchants strangle kings",
+          "effects": {
+            "Power": 8,
+            "Wealth": -10,
+            "People": 6,
+            "Knowledge": 0
+          },
+          "nextCardIndex": 4
+        },
+        "rightChoice": {
           "text": "Accept his gold and pledge future favor",
           "effects": {
-            "Power": 5,
-            "Wealth": 25,
-            "People": -5,
+            "Power": -8,
+            "Wealth": 16,
+            "People": -6,
             "Knowledge": 0
           },
           "nextCardIndex": 3
-        },
-        "rightChoice": {
-          "text": "Refuse; debts to merchants strangle kings",
-          "effects": {
-            "Power": 10,
-            "Wealth": -10,
-            "People": 10,
-            "Knowledge": 5
-          },
-          "nextCardIndex": 4
         },
         "archetype": "opportunity",
         "imageUrl": "https://store.swipeverse.app/art/kingdom/opportunity.webp"
@@ -84,9 +84,9 @@
         "leftChoice": {
           "text": "Offer him a duchy in the realm you'll reclaim",
           "effects": {
-            "Power": 15,
-            "Wealth": -10,
-            "People": 0,
+            "Power": 12,
+            "Wealth": -8,
+            "People": -6,
             "Knowledge": 0
           },
           "nextCardIndex": 5
@@ -94,7 +94,7 @@
         "rightChoice": {
           "text": "Appeal to his honor and old oaths",
           "effects": {
-            "Power": 5,
+            "Power": -6,
             "Wealth": 0,
             "People": 10,
             "Knowledge": 5
@@ -109,19 +109,19 @@
         "leftChoice": {
           "text": "Vow to find proof of the forgery",
           "effects": {
-            "Power": 0,
-            "Wealth": -5,
-            "People": 5,
-            "Knowledge": 20
+            "Power": -8,
+            "Wealth": 0,
+            "People": 0,
+            "Knowledge": 14
           },
           "nextCardIndex": 5
         },
         "rightChoice": {
           "text": "Dismiss lies with steel, not scholarship",
           "effects": {
-            "Power": 15,
-            "Wealth": -5,
-            "People": -5,
+            "Power": 12,
+            "Wealth": 0,
+            "People": -6,
             "Knowledge": -10
           },
           "nextCardIndex": 7
@@ -134,19 +134,19 @@
         "leftChoice": {
           "text": "Drill them hard into a disciplined core",
           "effects": {
-            "Power": 15,
-            "Wealth": -10,
-            "People": -5,
-            "Knowledge": 5
+            "Power": 12,
+            "Wealth": -6,
+            "People": -12,
+            "Knowledge": 4
           },
           "nextCardIndex": 8
         },
         "rightChoice": {
           "text": "Win their hearts with promises and feasting",
           "effects": {
-            "Power": -5,
-            "Wealth": -15,
-            "People": 20,
+            "Power": -6,
+            "Wealth": -14,
+            "People": 16,
             "Knowledge": 0
           },
           "nextCardIndex": 9
@@ -159,22 +159,36 @@
         "leftChoice": {
           "text": "Welcome him and learn the enemy's movements",
           "effects": {
-            "Power": 5,
+            "Power": -5,
             "Wealth": 0,
-            "People": 5,
-            "Knowledge": 15
+            "People": 6,
+            "Knowledge": 12
           },
-          "nextCardIndex": 8
+          "nextCardIndex": 8,
+          "branches": [
+            {
+              "stat": "Wealth",
+              "lte": 35,
+              "nextCardIndex": 7
+            }
+          ]
         },
         "rightChoice": {
           "text": "Distrust him; deserters betray twice",
           "effects": {
-            "Power": 5,
+            "Power": 6,
             "Wealth": 0,
             "People": -10,
-            "Knowledge": -5
+            "Knowledge": -8
           },
-          "nextCardIndex": 9
+          "nextCardIndex": 9,
+          "branches": [
+            {
+              "stat": "Wealth",
+              "lte": 35,
+              "nextCardIndex": 7
+            }
+          ]
         },
         "archetype": "petitioner",
         "imageUrl": "https://store.swipeverse.app/art/kingdom/petitioner.webp"
@@ -184,8 +198,8 @@
         "leftChoice": {
           "text": "Wager everything on the dice",
           "effects": {
-            "Power": -5,
-            "Wealth": 30,
+            "Power": -8,
+            "Wealth": 18,
             "People": -10,
             "Knowledge": 0
           },
@@ -194,10 +208,10 @@
         "rightChoice": {
           "text": "Walk out and rely on your growing band",
           "effects": {
-            "Power": 5,
+            "Power": 6,
             "Wealth": -10,
-            "People": 10,
-            "Knowledge": 5
+            "People": 8,
+            "Knowledge": 0
           },
           "nextCardIndex": 5
         },
@@ -210,19 +224,19 @@
           "text": "Set a trap and take one alive",
           "effects": {
             "Power": 10,
-            "Wealth": -5,
-            "People": 0,
-            "Knowledge": 15
+            "Wealth": 0,
+            "People": -6,
+            "Knowledge": 12
           },
           "nextCardIndex": 10
         },
         "rightChoice": {
-          "text": "Scatter your camp and vanish into the hills",
+          "text": "Vanish into the hills and keep your people safe",
           "effects": {
-            "Power": -10,
+            "Power": -12,
             "Wealth": -5,
-            "People": 15,
-            "Knowledge": 5
+            "People": 10,
+            "Knowledge": 0
           },
           "nextCardIndex": 11
         },
@@ -234,9 +248,9 @@
         "leftChoice": {
           "text": "Rule for the wronged farmer, restore the granary",
           "effects": {
-            "Power": 5,
+            "Power": -5,
             "Wealth": -10,
-            "People": 15,
+            "People": 14,
             "Knowledge": 0
           },
           "nextCardIndex": 10
@@ -244,10 +258,10 @@
         "rightChoice": {
           "text": "Force a marriage-truce binding both to you",
           "effects": {
-            "Power": 10,
+            "Power": 12,
             "Wealth": 0,
-            "People": -5,
-            "Knowledge": 10
+            "People": -12,
+            "Knowledge": 0
           },
           "nextCardIndex": 11
         },
@@ -255,23 +269,23 @@
         "imageUrl": "https://store.swipeverse.app/art/kingdom/judgement.webp"
       },
       {
-        "prompt": "The tutor uncovers the forger's own confession, hidden in a monastery. With a printing press seized from a rebel monk, you could spread the truth.",
+        "prompt": "Your old tutor uncovers the forger's own confession, hidden in a monastery. With a printing press seized from a rebel monk, you could spread the truth.",
         "leftChoice": {
           "text": "Print the confession across the province",
           "effects": {
-            "Power": 10,
-            "Wealth": -15,
-            "People": 20,
-            "Knowledge": 15
+            "Power": 6,
+            "Wealth": -14,
+            "People": 14,
+            "Knowledge": 0
           },
           "nextCardIndex": 12
         },
         "rightChoice": {
           "text": "Hold the proof secret as leverage",
           "effects": {
-            "Power": 15,
+            "Power": 8,
             "Wealth": 0,
-            "People": -10,
+            "People": -12,
             "Knowledge": 10
           },
           "nextCardIndex": 13
@@ -284,10 +298,10 @@
         "leftChoice": {
           "text": "Reveal yourself publicly and denounce him",
           "effects": {
-            "Power": 15,
-            "Wealth": -5,
-            "People": 15,
-            "Knowledge": -5
+            "Power": 12,
+            "Wealth": 0,
+            "People": 10,
+            "Knowledge": -10
           },
           "nextCardIndex": 12
         },
@@ -295,9 +309,9 @@
           "text": "Let a decoy 'imposter' be captured to buy time",
           "effects": {
             "Power": -10,
-            "Wealth": 5,
-            "People": -10,
-            "Knowledge": 20
+            "Wealth": -5,
+            "People": -8,
+            "Knowledge": 14
           },
           "nextCardIndex": 13
         },
@@ -309,9 +323,9 @@
         "leftChoice": {
           "text": "Kneel and pledge to restore Church lands",
           "effects": {
-            "Power": 15,
-            "Wealth": -15,
-            "People": 10,
+            "Power": -10,
+            "Wealth": -10,
+            "People": 14,
             "Knowledge": 0
           },
           "nextCardIndex": 14
@@ -319,10 +333,10 @@
         "rightChoice": {
           "text": "Demand blessing on your terms alone",
           "effects": {
-            "Power": 20,
+            "Power": 14,
             "Wealth": 0,
-            "People": -10,
-            "Knowledge": -5
+            "People": -12,
+            "Knowledge": 0
           },
           "nextCardIndex": 15
         },
@@ -332,22 +346,22 @@
       {
         "prompt": "A spymistress once loyal to the crown slips into your tent. 'I served your father. The usurper's court rots with doubters — I can bring them to you.'",
         "leftChoice": {
-          "text": "Trust her and share your plans",
+          "text": "Trust her, and trade your plans for her secrets",
           "effects": {
-            "Power": 5,
+            "Power": -8,
             "Wealth": 0,
-            "People": 0,
-            "Knowledge": 25
+            "People": 8,
+            "Knowledge": 14
           },
           "nextCardIndex": 14
         },
         "rightChoice": {
-          "text": "Use her but tell her nothing vital",
+          "text": "Pay for her reports but tell her nothing",
           "effects": {
-            "Power": 10,
-            "Wealth": 5,
-            "People": -5,
-            "Knowledge": 5
+            "Power": 8,
+            "Wealth": -10,
+            "People": -6,
+            "Knowledge": 6
           },
           "nextCardIndex": 15
         },
@@ -359,20 +373,20 @@
         "leftChoice": {
           "text": "Lock down the camp and interrogate everyone",
           "effects": {
-            "Power": 10,
-            "Wealth": -5,
-            "People": -15,
-            "Knowledge": 15
+            "Power": 12,
+            "Wealth": 0,
+            "People": -14,
+            "Knowledge": 0
           },
           "nextCardIndex": 16
         },
         "rightChoice": {
           "text": "Feign death to draw the traitor out",
           "effects": {
-            "Power": -5,
+            "Power": -12,
             "Wealth": 0,
-            "People": 10,
-            "Knowledge": 20
+            "People": 6,
+            "Knowledge": 12
           },
           "nextCardIndex": 17
         },
@@ -384,20 +398,20 @@
         "leftChoice": {
           "text": "Lead the night raid yourself",
           "effects": {
-            "Power": 20,
+            "Power": 12,
             "Wealth": 0,
             "People": 10,
-            "Knowledge": -10
+            "Knowledge": -8
           },
           "nextCardIndex": 16
         },
         "rightChoice": {
-          "text": "Burn the mill from afar, taking no prisoners",
+          "text": "Watch the mill and learn who pays them",
           "effects": {
-            "Power": 10,
-            "Wealth": -5,
-            "People": -10,
-            "Knowledge": 5
+            "Power": -10,
+            "Wealth": -6,
+            "People": -4,
+            "Knowledge": 14
           },
           "nextCardIndex": 17
         },
@@ -409,19 +423,19 @@
         "leftChoice": {
           "text": "Accept the shadow-ally's terms",
           "effects": {
-            "Power": 15,
-            "Wealth": 15,
-            "People": -5,
-            "Knowledge": 10
+            "Power": 8,
+            "Wealth": 14,
+            "People": -14,
+            "Knowledge": 6
           },
           "nextCardIndex": 18
         },
         "rightChoice": {
           "text": "Refuse — a traitor to one is a traitor to all",
           "effects": {
-            "Power": 10,
-            "Wealth": -5,
-            "People": 15,
+            "Power": -8,
+            "Wealth": -8,
+            "People": 12,
             "Knowledge": 0
           },
           "nextCardIndex": 17
@@ -434,9 +448,9 @@
         "leftChoice": {
           "text": "Call a great muster in the town square",
           "effects": {
-            "Power": 15,
-            "Wealth": -10,
-            "People": 20,
+            "Power": 14,
+            "Wealth": -12,
+            "People": 14,
             "Knowledge": 0
           },
           "nextCardIndex": 18
@@ -444,10 +458,10 @@
         "rightChoice": {
           "text": "Wait for more provinces before showing your hand",
           "effects": {
-            "Power": -10,
-            "Wealth": 10,
-            "People": -15,
-            "Knowledge": 10
+            "Power": -14,
+            "Wealth": 8,
+            "People": -10,
+            "Knowledge": 8
           },
           "nextCardIndex": 19
         },
@@ -459,19 +473,19 @@
         "leftChoice": {
           "text": "Swear the oath before them all",
           "effects": {
-            "Power": 15,
+            "Power": 10,
             "Wealth": -5,
-            "People": 20,
-            "Knowledge": 5
+            "People": 14,
+            "Knowledge": -8
           },
           "nextCardIndex": 19
         },
         "rightChoice": {
           "text": "Swear privately, sparing the risk of spies",
           "effects": {
-            "Power": 10,
-            "Wealth": 5,
-            "People": -5,
+            "Power": -8,
+            "Wealth": 0,
+            "People": -8,
             "Knowledge": 10
           },
           "nextCardIndex": 19
@@ -484,19 +498,19 @@
         "leftChoice": {
           "text": "Raise the banner and march toward the heartland",
           "effects": {
-            "Power": 10,
-            "Wealth": 0,
-            "People": 10,
+            "Power": 8,
+            "Wealth": -6,
+            "People": 6,
             "Knowledge": 0
           }
         },
         "rightChoice": {
           "text": "Raise the banner and send envoys to rally the realm",
           "effects": {
-            "Power": 5,
-            "Wealth": 5,
+            "Power": -5,
+            "Wealth": -5,
             "People": 5,
-            "Knowledge": 10
+            "Knowledge": 5
           }
         },
         "archetype": "terminal",
@@ -3069,22 +3083,22 @@
         "leftChoice": {
           "text": "Take it down and forensically image the disk now",
           "effects": {
-            "Power": 8,
-            "Wealth": -6,
-            "People": -12,
+            "Power": 6,
+            "Wealth": -12,
+            "People": -10,
             "Knowledge": 12
           },
           "nextCardIndex": 1
         },
         "rightChoice": {
-          "text": "Keep it live and capture volatile data first",
+          "text": "Keep it live so the business can run",
           "effects": {
             "Power": -6,
-            "Wealth": 4,
-            "People": 8,
-            "Knowledge": -6
+            "Wealth": 12,
+            "People": 6,
+            "Knowledge": -10
           },
-          "nextCardIndex": 10
+          "nextCardIndex": 3
         },
         "archetype": "crisis",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/crisis.webp"
@@ -3094,10 +3108,10 @@
         "leftChoice": {
           "text": "Complete every custody form contemporaneously",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": 6,
-            "Knowledge": 4
+            "Power": 8,
+            "Wealth": -6,
+            "People": -8,
+            "Knowledge": 8
           },
           "nextCardIndex": 2
         },
@@ -3105,9 +3119,9 @@
           "text": "Move the drives now, reconstruct paperwork after",
           "effects": {
             "Power": -8,
-            "Wealth": 6,
-            "People": -4,
-            "Knowledge": -6
+            "Wealth": 8,
+            "People": 8,
+            "Knowledge": -12
           },
           "nextCardIndex": 3
         },
@@ -3119,20 +3133,20 @@
         "leftChoice": {
           "text": "Use the admin's logs; the intelligence is too valuable",
           "effects": {
-            "Power": -6,
-            "Wealth": 4,
-            "People": -4,
-            "Knowledge": 8
+            "Power": -10,
+            "Wealth": 8,
+            "People": 6,
+            "Knowledge": 10
           },
           "nextCardIndex": 3
         },
         "rightChoice": {
           "text": "Document them as tainted and re-collect from source",
           "effects": {
-            "Power": 6,
-            "Wealth": 0,
-            "People": 4,
-            "Knowledge": -8
+            "Power": 10,
+            "Wealth": -10,
+            "People": -8,
+            "Knowledge": 0
           },
           "nextCardIndex": 3
         },
@@ -3144,20 +3158,20 @@
         "leftChoice": {
           "text": "Follow the order of volatility precisely",
           "effects": {
-            "Power": -4,
-            "Wealth": -6,
-            "People": 2,
-            "Knowledge": 10
+            "Power": 6,
+            "Wealth": -8,
+            "People": -10,
+            "Knowledge": 12
           },
           "nextCardIndex": 4
         },
         "rightChoice": {
           "text": "Prioritize the disk image and accept volatile loss",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": -2,
-            "Knowledge": -10
+            "Power": -8,
+            "Wealth": 8,
+            "People": 8,
+            "Knowledge": -12
           },
           "nextCardIndex": 5
         },
@@ -3169,9 +3183,9 @@
         "leftChoice": {
           "text": "Bring in law enforcement immediately",
           "effects": {
-            "Power": -10,
-            "Wealth": 2,
-            "People": -8,
+            "Power": -14,
+            "Wealth": 6,
+            "People": 8,
             "Knowledge": 8
           },
           "nextCardIndex": 5
@@ -3179,9 +3193,9 @@
         "rightChoice": {
           "text": "Hold off until your internal picture is firmer",
           "effects": {
-            "Power": -6,
-            "Wealth": 6,
-            "People": 10,
+            "Power": 10,
+            "Wealth": -6,
+            "People": -8,
             "Knowledge": -6
           },
           "nextCardIndex": 5
@@ -3192,22 +3206,22 @@
       {
         "prompt": "A journalist asks who did this. You have loose indicators pointing at a known ransomware crew, but your attribution confidence is thin — infrastructure can be rented and TTPs mimicked.",
         "leftChoice": {
-          "text": "Name the crew publicly to reassure customers",
+          "text": "Decline attribution until evidence supports it",
           "effects": {
-            "Power": 2,
-            "Wealth": 2,
-            "People": -10,
-            "Knowledge": -6
+            "Power": 8,
+            "Wealth": -5,
+            "People": -12,
+            "Knowledge": 6
           },
           "nextCardIndex": 6
         },
         "rightChoice": {
-          "text": "Decline attribution until evidence supports it",
+          "text": "Name the crew publicly to reassure customers",
           "effects": {
-            "Power": 6,
-            "Wealth": 0,
-            "People": -6,
-            "Knowledge": 2
+            "Power": -8,
+            "Wealth": 8,
+            "People": 12,
+            "Knowledge": -12
           },
           "nextCardIndex": 6
         },
@@ -3219,20 +3233,20 @@
         "leftChoice": {
           "text": "Pay for certified long-term cold storage",
           "effects": {
-            "Power": 2,
-            "Wealth": -10,
-            "People": 4,
-            "Knowledge": 4
+            "Power": 6,
+            "Wealth": -16,
+            "People": 0,
+            "Knowledge": 10
           },
           "nextCardIndex": 7
         },
         "rightChoice": {
           "text": "Use standard backups and move on",
           "effects": {
-            "Power": -4,
-            "Wealth": 10,
-            "People": -2,
-            "Knowledge": -8
+            "Power": -6,
+            "Wealth": 14,
+            "People": 0,
+            "Knowledge": -12
           },
           "nextCardIndex": 8
         },
@@ -3242,22 +3256,22 @@
       {
         "prompt": "The board wants your briefing. Do you present the messy truth — gaps in logging, uncertain dwell time, unfinished analysis — or a cleaner narrative that projects control but overstates what you actually know?",
         "leftChoice": {
-          "text": "Give a candid, caveated forensic briefing",
+          "text": "Tell them the truth, gaps and all",
           "effects": {
-            "Power": -4,
-            "Wealth": 8,
-            "People": -4,
-            "Knowledge": -2
+            "Power": -12,
+            "Wealth": -6,
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 8
         },
         "rightChoice": {
           "text": "Deliver a confident, reassuring summary",
           "effects": {
-            "Power": 6,
-            "Wealth": 4,
-            "People": -6,
-            "Knowledge": -4
+            "Power": 12,
+            "Wealth": 6,
+            "People": 0,
+            "Knowledge": -12
           },
           "nextCardIndex": 9
         },
@@ -3269,20 +3283,20 @@
         "leftChoice": {
           "text": "Build the fully documented evidentiary package",
           "effects": {
-            "Power": 2,
-            "Wealth": -8,
-            "People": 4,
-            "Knowledge": 2
+            "Power": 0,
+            "Wealth": 14,
+            "People": -14,
+            "Knowledge": 6
           },
           "nextCardIndex": 9
         },
         "rightChoice": {
           "text": "Submit a streamlined claim to speed payout",
           "effects": {
-            "Power": 2,
-            "Wealth": 6,
-            "People": 2,
-            "Knowledge": -6
+            "Power": -6,
+            "Wealth": 5,
+            "People": 8,
+            "Knowledge": -8
           },
           "nextCardIndex": 9
         },
@@ -3294,20 +3308,20 @@
         "leftChoice": {
           "text": "Run the investigation under full legal privilege",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": 4,
-            "Knowledge": 2
+            "Power": 12,
+            "Wealth": -8,
+            "People": -6,
+            "Knowledge": -8
           },
           "nextCardIndex": 10
         },
         "rightChoice": {
           "text": "Keep findings open to speed internal response",
           "effects": {
-            "Power": -4,
+            "Power": -10,
             "Wealth": 6,
-            "People": -2,
-            "Knowledge": -4
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 11
         },
@@ -3319,20 +3333,20 @@
         "leftChoice": {
           "text": "Perform a live memory capture and document it",
           "effects": {
-            "Power": -6,
-            "Wealth": -4,
-            "People": 2,
-            "Knowledge": 8
+            "Power": -10,
+            "Wealth": 0,
+            "People": -5,
+            "Knowledge": 14
           },
           "nextCardIndex": 11
         },
         "rightChoice": {
           "text": "Power down cleanly to avoid altering the machine",
           "effects": {
-            "Power": 4,
-            "Wealth": 2,
-            "People": -2,
-            "Knowledge": -10
+            "Power": 8,
+            "Wealth": 0,
+            "People": 6,
+            "Knowledge": -12
           },
           "nextCardIndex": 12
         },
@@ -3344,20 +3358,20 @@
         "leftChoice": {
           "text": "Use hardware write-blockers on every drive",
           "effects": {
-            "Power": 2,
-            "Wealth": -6,
-            "People": 2,
-            "Knowledge": 2
+            "Power": 6,
+            "Wealth": -8,
+            "People": -8,
+            "Knowledge": 8
           },
-          "nextCardIndex": 12
+          "nextCardIndex": 13
         },
         "rightChoice": {
           "text": "Use validated software imaging to keep pace",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": -2,
-            "Knowledge": -4
+            "Power": -6,
+            "Wealth": 6,
+            "People": 8,
+            "Knowledge": -8
           },
           "nextCardIndex": 12
         },
@@ -3369,20 +3383,20 @@
         "leftChoice": {
           "text": "Hash and verify every image before analysis",
           "effects": {
-            "Power": 2,
-            "Wealth": 4,
-            "People": 2,
-            "Knowledge": -4
+            "Power": 6,
+            "Wealth": -6,
+            "People": -10,
+            "Knowledge": 10
           },
           "nextCardIndex": 13
         },
         "rightChoice": {
           "text": "Trust the imaging tool's own verification",
           "effects": {
-            "Power": -2,
+            "Power": -6,
             "Wealth": 6,
-            "People": -4,
-            "Knowledge": -6
+            "People": 8,
+            "Knowledge": -10
           },
           "nextCardIndex": 14
         },
@@ -3394,20 +3408,20 @@
         "leftChoice": {
           "text": "Keep it in-house to control cost and narrative",
           "effects": {
-            "Power": 6,
-            "Wealth": 8,
-            "People": -4,
-            "Knowledge": -6
+            "Power": 8,
+            "Wealth": 10,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 14
         },
         "rightChoice": {
           "text": "Retain the external forensic firm as expert",
           "effects": {
-            "Power": -4,
-            "Wealth": -8,
-            "People": 6,
-            "Knowledge": 6
+            "Power": -10,
+            "Wealth": -14,
+            "People": 8,
+            "Knowledge": 10
           },
           "nextCardIndex": 14
         },
@@ -3419,22 +3433,22 @@
         "leftChoice": {
           "text": "Conduct a formal, documented interview now",
           "effects": {
-            "Power": 4,
-            "Wealth": 6,
-            "People": -8,
-            "Knowledge": 2
+            "Power": 10,
+            "Wealth": 0,
+            "People": -12,
+            "Knowledge": -6
           },
           "nextCardIndex": 15
         },
         "rightChoice": {
           "text": "Monitor quietly and gather more evidence",
           "effects": {
-            "Power": -2,
-            "Wealth": -4,
-            "People": 4,
-            "Knowledge": 8
+            "Power": -8,
+            "Wealth": -6,
+            "People": 8,
+            "Knowledge": 12
           },
-          "nextCardIndex": 15
+          "nextCardIndex": 16
         },
         "archetype": "judgement",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/judgement.webp"
@@ -3444,20 +3458,20 @@
         "leftChoice": {
           "text": "Build the exhaustive correlated timeline",
           "effects": {
-            "Power": 2,
-            "Wealth": -8,
-            "People": 2,
-            "Knowledge": 8
+            "Power": 6,
+            "Wealth": -12,
+            "People": -10,
+            "Knowledge": 14
           },
-          "nextCardIndex": 16
+          "nextCardIndex": 17
         },
         "rightChoice": {
           "text": "Deliver a focused timeline of critical events",
           "effects": {
             "Power": -6,
-            "Wealth": 4,
-            "People": 4,
-            "Knowledge": -6
+            "Wealth": 8,
+            "People": 8,
+            "Knowledge": -10
           },
           "nextCardIndex": 16
         },
@@ -3469,22 +3483,22 @@
         "leftChoice": {
           "text": "Run deep exfiltration analysis to scope it",
           "effects": {
-            "Power": 2,
-            "Wealth": -2,
-            "People": -4,
-            "Knowledge": 4
+            "Power": 8,
+            "Wealth": -6,
+            "People": -10,
+            "Knowledge": 12
           },
           "nextCardIndex": 17
         },
         "rightChoice": {
           "text": "Assume worst case and notify broadly now",
           "effects": {
-            "Power": -4,
-            "Wealth": -6,
-            "People": -4,
-            "Knowledge": -2
+            "Power": -10,
+            "Wealth": -10,
+            "People": 12,
+            "Knowledge": -8
           },
-          "nextCardIndex": 17
+          "nextCardIndex": 18
         },
         "archetype": "crisis",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/crisis.webp"
@@ -3494,20 +3508,20 @@
         "leftChoice": {
           "text": "Notify the regulator early with what you know",
           "effects": {
-            "Power": -2,
-            "Wealth": -4,
-            "People": 8,
-            "Knowledge": -2
+            "Power": -8,
+            "Wealth": 0,
+            "People": 10,
+            "Knowledge": -6
           },
           "nextCardIndex": 18
         },
         "rightChoice": {
           "text": "Wait until forensic scope is confirmed",
           "effects": {
-            "Power": -4,
-            "Wealth": 2,
-            "People": -6,
-            "Knowledge": -2
+            "Power": 8,
+            "Wealth": -6,
+            "People": -10,
+            "Knowledge": 8
           },
           "nextCardIndex": 18
         },
@@ -3519,20 +3533,20 @@
         "leftChoice": {
           "text": "Deliver the prosecution-ready evidence package",
           "effects": {
-            "Power": 6,
-            "Wealth": 4,
-            "People": 4,
-            "Knowledge": -2
+            "Power": 10,
+            "Wealth": -12,
+            "People": -6,
+            "Knowledge": 8
           },
           "nextCardIndex": 19
         },
         "rightChoice": {
           "text": "Recommend settling and dropping prosecution",
           "effects": {
-            "Power": -6,
-            "Wealth": 10,
-            "People": -4,
-            "Knowledge": -6
+            "Power": -12,
+            "Wealth": 12,
+            "People": 8,
+            "Knowledge": -8
           },
           "nextCardIndex": 19
         },
