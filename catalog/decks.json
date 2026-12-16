@@ -1551,16 +1551,6 @@
       {
         "prompt": "Raiders pour over the settlement wall as the fuel depot burns. Your people scatter toward the motor pool, screaming your name. There's no time to save it all.",
         "leftChoice": {
-          "text": "Hold the streets and cover the retreat",
-          "effects": {
-            "Power": 10,
-            "Wealth": -5,
-            "People": -10,
-            "Knowledge": 0
-          },
-          "nextCardIndex": 1
-        },
-        "rightChoice": {
           "text": "Sound the horns and flee at once",
           "effects": {
             "Power": -5,
@@ -1569,6 +1559,16 @@
             "Knowledge": 0
           },
           "nextCardIndex": 2
+        },
+        "rightChoice": {
+          "text": "Hold the streets and cover the retreat",
+          "effects": {
+            "Power": 10,
+            "Wealth": -5,
+            "People": -10,
+            "Knowledge": 0
+          },
+          "nextCardIndex": 1
         },
         "archetype": "crisis",
         "imageUrl": "https://store.swipeverse.app/art/postapoc/crisis.webp"
@@ -1676,16 +1676,6 @@
       {
         "prompt": "A lone raider outrider tails your dust trail, radio crackling. If he reports your heading, the cordon will be ready.",
         "leftChoice": {
-          "text": "Ambush and silence him",
-          "effects": {
-            "Power": 10,
-            "Wealth": 5,
-            "People": -5,
-            "Knowledge": 0
-          },
-          "nextCardIndex": 7
-        },
-        "rightChoice": {
           "text": "Kill your lights and hide the convoy",
           "effects": {
             "Power": -5,
@@ -1694,6 +1684,16 @@
             "Knowledge": 5
           },
           "nextCardIndex": 8
+        },
+        "rightChoice": {
+          "text": "Ambush and silence him",
+          "effects": {
+            "Power": 10,
+            "Wealth": 5,
+            "People": -5,
+            "Knowledge": 0
+          },
+          "nextCardIndex": 7
         },
         "archetype": "crisis",
         "imageUrl": "https://store.swipeverse.app/art/postapoc/crisis.webp"
@@ -1801,16 +1801,6 @@
       {
         "prompt": "A soot-streaked child tugs your sleeve. 'My gran and our dog are still back at the wagon. Please. We won't leave without them.'",
         "leftChoice": {
-          "text": "Send a truck back for them",
-          "effects": {
-            "Power": 0,
-            "Wealth": -10,
-            "People": 10,
-            "Knowledge": 0
-          },
-          "nextCardIndex": 11
-        },
-        "rightChoice": {
           "text": "We can't stop — I'm sorry",
           "effects": {
             "Power": 5,
@@ -1819,6 +1809,16 @@
             "Knowledge": 0
           },
           "nextCardIndex": 12
+        },
+        "rightChoice": {
+          "text": "Send a truck back for them",
+          "effects": {
+            "Power": 0,
+            "Wealth": -10,
+            "People": 10,
+            "Knowledge": 0
+          },
+          "nextCardIndex": 11
         },
         "archetype": "petitioner",
         "imageUrl": "https://store.swipeverse.app/art/postapoc/petitioner.webp"
