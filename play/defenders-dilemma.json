@@ -34,20 +34,20 @@
         "leftChoice": {
           "text": "Leave it for now, plan a proper fix",
           "effects": {
-            "Power": -8,
+            "Power": -10,
             "Wealth": 0,
-            "People": 6,
-            "Knowledge": 6
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 1
         },
         "rightChoice": {
           "text": "Ban shared logins immediately",
           "effects": {
-            "Power": 10,
-            "Wealth": -6,
-            "People": -8,
-            "Knowledge": -8
+            "Power": 12,
+            "Wealth": -8,
+            "People": -10,
+            "Knowledge": -10
           },
           "nextCardIndex": 1
         },
@@ -59,19 +59,19 @@
         "leftChoice": {
           "text": "Do a quick basic check first",
           "effects": {
-            "Power": 8,
-            "Wealth": -2,
-            "People": -6,
-            "Knowledge": -4
+            "Power": 10,
+            "Wealth": -5,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 2
         },
         "rightChoice": {
           "text": "Grant full access to keep Dave happy",
           "effects": {
-            "Power": -10,
+            "Power": -12,
             "Wealth": 0,
-            "People": 8,
+            "People": 10,
             "Knowledge": 10
           },
           "nextCardIndex": 2
@@ -84,10 +84,10 @@
         "leftChoice": {
           "text": "Disable the old accounts today",
           "effects": {
-            "Power": 2,
-            "Wealth": -2,
-            "People": 2,
-            "Knowledge": -4
+            "Power": 12,
+            "Wealth": -4,
+            "People": 0,
+            "Knowledge": -8
           },
           "nextCardIndex": 3
         },
@@ -96,8 +96,8 @@
           "effects": {
             "Power": -12,
             "Wealth": 0,
-            "People": 2,
-            "Knowledge": 6
+            "People": 6,
+            "Knowledge": 8
           },
           "nextCardIndex": 3
         },
@@ -107,24 +107,24 @@
       {
         "prompt": "Sales lead Marco corners you. 'I close deals from my personal Gmail — it's fast and clients love it. The company email is clunky and I don't have time to relearn everything this quarter.'",
         "leftChoice": {
-          "text": "Tolerate his Gmail for now",
-          "effects": {
-            "Power": -6,
-            "Wealth": 0,
-            "People": 4,
-            "Knowledge": 8
-          },
-          "nextCardIndex": 4
-        },
-        "rightChoice": {
           "text": "Move him onto company email now",
           "effects": {
-            "Power": 8,
-            "Wealth": -8,
-            "People": -4,
-            "Knowledge": -6
+            "Power": 10,
+            "Wealth": -10,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 5
+        },
+        "rightChoice": {
+          "text": "Tolerate his Gmail for now",
+          "effects": {
+            "Power": -10,
+            "Wealth": 0,
+            "People": 8,
+            "Knowledge": 10
+          },
+          "nextCardIndex": 4
         },
         "archetype": "petitioner",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/petitioner.webp"
@@ -134,10 +134,10 @@
         "leftChoice": {
           "text": "Quarantine it, don't plug it in",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": -4,
-            "Knowledge": -4
+            "Power": 10,
+            "Wealth": 0,
+            "People": 0,
+            "Knowledge": -5
           },
           "nextCardIndex": 5
         },
@@ -146,8 +146,8 @@
           "effects": {
             "Power": -14,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 2
+            "People": 8,
+            "Knowledge": 6
           },
           "nextCardIndex": 6
         },
@@ -159,19 +159,19 @@
         "leftChoice": {
           "text": "Buy the basic protection",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": 2,
-            "Knowledge": 2
+            "Power": 8,
+            "Wealth": -10,
+            "People": 0,
+            "Knowledge": 0
           },
           "nextCardIndex": 6
         },
         "rightChoice": {
           "text": "Decline and save the money",
           "effects": {
-            "Power": -8,
-            "Wealth": 6,
-            "People": -2,
+            "Power": -10,
+            "Wealth": 10,
+            "People": 0,
             "Knowledge": 0
           },
           "nextCardIndex": 6
@@ -184,20 +184,20 @@
         "leftChoice": {
           "text": "Be honest and admit the gaps",
           "effects": {
-            "Power": 2,
-            "Wealth": -2,
-            "People": 4,
-            "Knowledge": -6
+            "Power": 6,
+            "Wealth": -6,
+            "People": 10,
+            "Knowledge": -10
           },
           "nextCardIndex": 7
         },
         "rightChoice": {
           "text": "Talk it up to look organised",
           "effects": {
-            "Power": -4,
-            "Wealth": 0,
-            "People": -6,
-            "Knowledge": 4
+            "Power": -8,
+            "Wealth": 6,
+            "People": -8,
+            "Knowledge": 10
           },
           "nextCardIndex": 7
         },
@@ -207,24 +207,24 @@
       {
         "prompt": "Friday, 4:45pm. Journalist Jordan rings. 'I've heard your company may have leaked customer details. I'm filing in an hour — got a comment before the weekend?' Your whole team is halfway out the door.",
         "leftChoice": {
+          "text": "Say 'no comment' and stall",
+          "effects": {
+            "Power": 0,
+            "Wealth": 6,
+            "People": -12,
+            "Knowledge": 8
+          },
+          "nextCardIndex": 9
+        },
+        "rightChoice": {
           "text": "Give an honest, short statement",
           "effects": {
             "Power": 0,
-            "Wealth": 2,
-            "People": 4,
-            "Knowledge": -4
+            "Wealth": -6,
+            "People": 10,
+            "Knowledge": -8
           },
           "nextCardIndex": 8
-        },
-        "rightChoice": {
-          "text": "Say 'no comment' and stall",
-          "effects": {
-            "Power": 2,
-            "Wealth": 0,
-            "People": -8,
-            "Knowledge": 4
-          },
-          "nextCardIndex": 9
         },
         "archetype": "crisis",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/crisis.webp"
@@ -234,20 +234,20 @@
         "leftChoice": {
           "text": "Explain honestly, including limits",
           "effects": {
-            "Power": 2,
-            "Wealth": -2,
+            "Power": 6,
+            "Wealth": -5,
             "People": 6,
-            "Knowledge": -4
+            "Knowledge": -8
           },
           "nextCardIndex": 9
         },
         "rightChoice": {
           "text": "Reassure her it's totally safe",
           "effects": {
-            "Power": -2,
+            "Power": -10,
             "Wealth": 0,
-            "People": 8,
-            "Knowledge": 2
+            "People": 10,
+            "Knowledge": 6
           },
           "nextCardIndex": 9
         },
@@ -259,20 +259,20 @@
         "leftChoice": {
           "text": "Alert all staff straight away",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": -4,
-            "Knowledge": -6
+            "Power": 12,
+            "Wealth": 0,
+            "People": -8,
+            "Knowledge": -10
           },
           "nextCardIndex": 10
         },
         "rightChoice": {
           "text": "Handle it quietly, don't alarm folk",
           "effects": {
-            "Power": -8,
+            "Power": -12,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 2
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 11
         },
@@ -284,20 +284,20 @@
         "leftChoice": {
           "text": "Reset the affected credentials now",
           "effects": {
-            "Power": 2,
-            "Wealth": -2,
-            "People": -2,
-            "Knowledge": -4
+            "Power": 10,
+            "Wealth": -5,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 11
         },
         "rightChoice": {
           "text": "Assume it's fine and just watch",
           "effects": {
-            "Power": -10,
+            "Power": -12,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 4
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 11
         },
@@ -309,10 +309,10 @@
         "leftChoice": {
           "text": "Fund proper backups",
           "effects": {
-            "Power": 2,
-            "Wealth": -4,
-            "People": 2,
-            "Knowledge": 2
+            "Power": 12,
+            "Wealth": -16,
+            "People": 0,
+            "Knowledge": 0
           },
           "nextCardIndex": 12
         },
@@ -320,8 +320,8 @@
           "text": "Skip it for now and hope",
           "effects": {
             "Power": -12,
-            "Wealth": 4,
-            "People": -2,
+            "Wealth": 12,
+            "People": 0,
             "Knowledge": 0
           },
           "nextCardIndex": 12
@@ -334,22 +334,22 @@
         "leftChoice": {
           "text": "Set a moderate, sensible rule",
           "effects": {
-            "Power": -4,
+            "Power": -8,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 6
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 13
         },
         "rightChoice": {
           "text": "Demand long passwords, changed monthly",
           "effects": {
-            "Power": 10,
-            "Wealth": -2,
-            "People": -8,
-            "Knowledge": -10
+            "Power": 12,
+            "Wealth": -4,
+            "People": -12,
+            "Knowledge": -12
           },
-          "nextCardIndex": 13
+          "nextCardIndex": 15
         },
         "archetype": "faction",
         "imageUrl": "https://store.swipeverse.app/art/cybersecurity/faction.webp"
@@ -359,20 +359,20 @@
         "leftChoice": {
           "text": "Roll out MFA for everyone",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": -6,
-            "Knowledge": -6
+            "Power": 14,
+            "Wealth": -8,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 14
         },
         "rightChoice": {
           "text": "Postpone it, too much hassle now",
           "effects": {
-            "Power": -8,
-            "Wealth": 2,
-            "People": 6,
-            "Knowledge": 6
+            "Power": -12,
+            "Wealth": 8,
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 14
         },
@@ -384,20 +384,20 @@
         "leftChoice": {
           "text": "Set up a separate guest Wi-Fi",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": 2,
-            "Knowledge": 2
+            "Power": 10,
+            "Wealth": -12,
+            "People": 0,
+            "Knowledge": 0
           },
           "nextCardIndex": 15
         },
         "rightChoice": {
           "text": "Keep sharing the main Wi-Fi",
           "effects": {
-            "Power": -8,
-            "Wealth": 2,
-            "People": 4,
-            "Knowledge": 4
+            "Power": -10,
+            "Wealth": 6,
+            "People": 5,
+            "Knowledge": 8
           },
           "nextCardIndex": 15
         },
@@ -409,20 +409,20 @@
         "leftChoice": {
           "text": "Ease off on a few controls",
           "effects": {
-            "Power": -8,
+            "Power": -12,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 8
+            "People": 10,
+            "Knowledge": 10
           },
           "nextCardIndex": 16
         },
         "rightChoice": {
           "text": "Hold firm on every control",
           "effects": {
-            "Power": 8,
+            "Power": 12,
             "Wealth": 0,
-            "People": -10,
-            "Knowledge": -8
+            "People": -14,
+            "Knowledge": -10
           },
           "nextCardIndex": 17
         },
@@ -434,20 +434,20 @@
         "leftChoice": {
           "text": "Invest sensibly in essentials",
           "effects": {
-            "Power": 2,
-            "Wealth": -6,
-            "People": 2,
-            "Knowledge": -2
+            "Power": 10,
+            "Wealth": -14,
+            "People": 0,
+            "Knowledge": 0
           },
           "nextCardIndex": 17
         },
         "rightChoice": {
           "text": "Cut spending to please Dave",
           "effects": {
-            "Power": -6,
-            "Wealth": 8,
-            "People": -2,
-            "Knowledge": 2
+            "Power": -10,
+            "Wealth": 14,
+            "People": 0,
+            "Knowledge": 0
           },
           "nextCardIndex": 18
         },
@@ -459,20 +459,20 @@
         "leftChoice": {
           "text": "Remote wipe the stolen laptop",
           "effects": {
-            "Power": 2,
-            "Wealth": 4,
-            "People": -4,
-            "Knowledge": -4
+            "Power": 10,
+            "Wealth": 0,
+            "People": -8,
+            "Knowledge": -12
           },
           "nextCardIndex": 18
         },
         "rightChoice": {
           "text": "Do nothing and hope it's fine",
           "effects": {
-            "Power": -10,
+            "Power": -12,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 2
+            "People": 6,
+            "Knowledge": 8
           },
           "nextCardIndex": 18
         },
@@ -484,20 +484,20 @@
         "leftChoice": {
           "text": "Tell the honest 'assume breach' story",
           "effects": {
-            "Power": -2,
-            "Wealth": 4,
-            "People": -2,
-            "Knowledge": 4
+            "Power": 10,
+            "Wealth": 0,
+            "People": -8,
+            "Knowledge": -5
           },
           "nextCardIndex": 19
         },
         "rightChoice": {
           "text": "Promise the board you're bulletproof",
           "effects": {
-            "Power": -2,
-            "Wealth": 2,
-            "People": 8,
-            "Knowledge": 2
+            "Power": -12,
+            "Wealth": 0,
+            "People": 12,
+            "Knowledge": 5
           },
           "nextCardIndex": 19
         },

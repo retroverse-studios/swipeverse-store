@@ -35,20 +35,20 @@
           "leftChoice": {
             "text": "Take the night runs",
             "effects": {
-              "Power": 10,
-              "Wealth": 15,
-              "People": -10,
-              "Knowledge": -5
+              "Power": 12,
+              "Wealth": 14,
+              "People": -12,
+              "Knowledge": -6
             },
             "nextCardIndex": 1
           },
           "rightChoice": {
             "text": "Keep to daylight routes",
             "effects": {
-              "Power": -5,
-              "Wealth": -10,
-              "People": 10,
-              "Knowledge": 5
+              "Power": -6,
+              "Wealth": -9,
+              "People": 12,
+              "Knowledge": 6
             },
             "nextCardIndex": 3
           },
@@ -60,19 +60,19 @@
           "leftChoice": {
             "text": "Order the pilots up anyway",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 5,
-              "People": -15,
-              "Knowledge": 10
+              "People": -18,
+              "Knowledge": 12
             },
             "nextCardIndex": 5
           },
           "rightChoice": {
             "text": "Ground the fleet and refund the mail",
             "effects": {
-              "Power": -5,
-              "Wealth": -20,
-              "People": 10,
+              "Power": -6,
+              "Wealth": -19,
+              "People": 12,
               "Knowledge": 0
             },
             "nextCardIndex": 4
@@ -85,10 +85,10 @@
           "leftChoice": {
             "text": "Chase the record",
             "effects": {
-              "Power": 15,
-              "Wealth": 10,
-              "People": -5,
-              "Knowledge": -10
+              "Power": 18,
+              "Wealth": 9,
+              "People": -6,
+              "Knowledge": -12
             },
             "nextCardIndex": 7
           },
@@ -97,8 +97,8 @@
             "effects": {
               "Power": 0,
               "Wealth": -5,
-              "People": 5,
-              "Knowledge": 5
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 5
           },
@@ -110,9 +110,9 @@
           "leftChoice": {
             "text": "Match the offer to keep them",
             "effects": {
-              "Power": 5,
-              "Wealth": -20,
-              "People": 15,
+              "Power": 6,
+              "Wealth": -19,
+              "People": 18,
               "Knowledge": 0
             },
             "nextCardIndex": 2
@@ -122,8 +122,8 @@
             "effects": {
               "Power": 0,
               "Wealth": 5,
-              "People": -15,
-              "Knowledge": -10
+              "People": -18,
+              "Knowledge": -12
             },
             "nextCardIndex": 8
           },
@@ -136,19 +136,19 @@
             "text": "Heed him and reroute",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
-              "People": 5,
-              "Knowledge": 15
+              "Wealth": -9,
+              "People": 6,
+              "Knowledge": 18
             },
             "nextCardIndex": 5
           },
           "rightChoice": {
             "text": "Take the fast valley route",
             "effects": {
-              "Power": 5,
-              "Wealth": 10,
+              "Power": 6,
+              "Wealth": 9,
               "People": 0,
-              "Knowledge": -15
+              "Knowledge": -18
             },
             "nextCardIndex": 9
           },
@@ -160,19 +160,19 @@
           "leftChoice": {
             "text": "Underbid everyone aggressively",
             "effects": {
-              "Power": 15,
-              "Wealth": -15,
+              "Power": 18,
+              "Wealth": -14,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": 6
             },
             "nextCardIndex": 6
           },
           "rightChoice": {
             "text": "Bid safe and sustainable",
             "effects": {
-              "Power": -5,
+              "Power": -6,
               "Wealth": 5,
-              "People": 5,
+              "People": 6,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -185,8 +185,8 @@
           "leftChoice": {
             "text": "Slip him an envelope",
             "effects": {
-              "Power": 10,
-              "Wealth": -20,
+              "Power": 12,
+              "Wealth": -19,
               "People": 0,
               "Knowledge": 0
             },
@@ -195,10 +195,10 @@
           "rightChoice": {
             "text": "Refuse and go through channels",
             "effects": {
-              "Power": -10,
+              "Power": -12,
               "Wealth": 0,
-              "People": 10,
-              "Knowledge": 5
+              "People": 12,
+              "Knowledge": 6
             },
             "nextCardIndex": 14
           },
@@ -210,10 +210,10 @@
           "leftChoice": {
             "text": "Thread the mountain shortcut",
             "effects": {
-              "Power": 5,
-              "Wealth": 15,
-              "People": -10,
-              "Knowledge": -10
+              "Power": 6,
+              "Wealth": 14,
+              "People": -12,
+              "Knowledge": -12
             },
             "nextCardIndex": 13
           },
@@ -221,9 +221,9 @@
             "text": "Fly the long safe arc",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
-              "People": 5,
-              "Knowledge": 10
+              "Wealth": -9,
+              "People": 6,
+              "Knowledge": 12
             },
             "nextCardIndex": 8
           },
@@ -236,8 +236,8 @@
             "text": "Grant the whole crew a raise",
             "effects": {
               "Power": 0,
-              "Wealth": -15,
-              "People": 15,
+              "Wealth": -14,
+              "People": 18,
               "Knowledge": 0
             },
             "nextCardIndex": 10
@@ -245,9 +245,9 @@
           "rightChoice": {
             "text": "Deny it, promise better times",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 5,
-              "People": -15,
+              "People": -18,
               "Knowledge": 0
             },
             "nextCardIndex": 9
@@ -261,19 +261,19 @@
             "text": "Set down in a pasture, save the crew",
             "effects": {
               "Power": 0,
-              "Wealth": -15,
-              "People": 10,
-              "Knowledge": 5
+              "Wealth": -14,
+              "People": 12,
+              "Knowledge": 6
             },
             "nextCardIndex": 10
           },
           "rightChoice": {
             "text": "Nurse the wounded bird home",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 0,
-              "People": -10,
-              "Knowledge": -5
+              "People": -12,
+              "Knowledge": -6
             },
             "nextCardIndex": 11
           },
@@ -285,20 +285,20 @@
           "leftChoice": {
             "text": "Back the cautious veteran",
             "effects": {
-              "Power": 10,
+              "Power": 12,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 10
+              "People": -6,
+              "Knowledge": 12
             },
             "nextCardIndex": 12
           },
           "rightChoice": {
             "text": "Back the daring young flyer",
             "effects": {
-              "Power": -5,
+              "Power": -6,
               "Wealth": 0,
-              "People": 10,
-              "Knowledge": -5
+              "People": 12,
+              "Knowledge": -6
             },
             "nextCardIndex": 16
           },
@@ -310,9 +310,9 @@
           "leftChoice": {
             "text": "Pay a generous pension",
             "effects": {
-              "Power": -5,
-              "Wealth": -20,
-              "People": 20,
+              "Power": -6,
+              "Wealth": -19,
+              "People": 24,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -320,9 +320,9 @@
           "rightChoice": {
             "text": "Offer only the bare minimum",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 5,
-              "People": -20,
+              "People": -24,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -335,10 +335,10 @@
           "leftChoice": {
             "text": "Fly the mystery charter",
             "effects": {
-              "Power": 5,
-              "Wealth": 25,
-              "People": -10,
-              "Knowledge": -5
+              "Power": 6,
+              "Wealth": 24,
+              "People": -12,
+              "Knowledge": -6
             },
             "nextCardIndex": 14
           },
@@ -347,8 +347,8 @@
             "effects": {
               "Power": 0,
               "Wealth": -5,
-              "People": 5,
-              "Knowledge": 5
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 14
           },
@@ -360,8 +360,8 @@
           "leftChoice": {
             "text": "Buy emergency fuel at any price",
             "effects": {
-              "Power": 5,
-              "Wealth": -25,
+              "Power": 6,
+              "Wealth": -24,
               "People": 0,
               "Knowledge": 0
             },
@@ -372,8 +372,8 @@
             "effects": {
               "Power": 0,
               "Wealth": -5,
-              "People": -10,
-              "Knowledge": 10
+              "People": -12,
+              "Knowledge": 12
             },
             "nextCardIndex": 15
           },
@@ -385,19 +385,19 @@
           "leftChoice": {
             "text": "Open every book and comply",
             "effects": {
-              "Power": -10,
-              "Wealth": -10,
-              "People": 5,
-              "Knowledge": 10
+              "Power": -12,
+              "Wealth": -9,
+              "People": 6,
+              "Knowledge": 12
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
             "text": "Quietly bribe the inspector",
             "effects": {
-              "Power": 15,
-              "Wealth": -15,
-              "People": -5,
+              "Power": 18,
+              "Wealth": -14,
+              "People": -6,
               "Knowledge": 0
             },
             "nextCardIndex": 15
@@ -408,24 +408,24 @@
         {
           "prompt": "The monsoon front rolls in early. Fly through it now and you keep the schedule; wait and you lose the day.",
           "leftChoice": {
-            "text": "Punch through the storm",
-            "effects": {
-              "Power": 10,
-              "Wealth": 10,
-              "People": -15,
-              "Knowledge": 10
-            },
-            "nextCardIndex": 18
-          },
-          "rightChoice": {
             "text": "Wait it out on the ground",
             "effects": {
-              "Power": -5,
-              "Wealth": -15,
-              "People": 10,
+              "Power": -6,
+              "Wealth": -14,
+              "People": 12,
               "Knowledge": 0
             },
             "nextCardIndex": 17
+          },
+          "rightChoice": {
+            "text": "Punch through the storm",
+            "effects": {
+              "Power": 12,
+              "Wealth": 9,
+              "People": -18,
+              "Knowledge": 12
+            },
+            "nextCardIndex": 18
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/aviation/gamble.webp"
@@ -435,19 +435,19 @@
           "leftChoice": {
             "text": "Give the kid his shot",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": -5,
-              "People": 10,
-              "Knowledge": -5
+              "People": 12,
+              "Knowledge": -6
             },
             "nextCardIndex": 17
           },
           "rightChoice": {
             "text": "Tell him to earn his hours first",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 0,
-              "People": -10,
+              "People": -12,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -461,19 +461,19 @@
             "text": "Buy the forecasts",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
+              "Wealth": -9,
               "People": 0,
-              "Knowledge": 20
+              "Knowledge": 24
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
             "text": "Trust your own weathered instincts",
             "effects": {
-              "Power": 10,
+              "Power": 12,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": -10
+              "People": 6,
+              "Knowledge": -12
             },
             "nextCardIndex": 18
           },
@@ -485,20 +485,20 @@
           "leftChoice": {
             "text": "Sign the exclusive government deal",
             "effects": {
-              "Power": 15,
-              "Wealth": 20,
-              "People": -10,
-              "Knowledge": -5
+              "Power": 18,
+              "Wealth": 19,
+              "People": -12,
+              "Knowledge": -6
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Stay independent",
             "effects": {
-              "Power": -5,
-              "Wealth": -10,
-              "People": 15,
-              "Knowledge": 10
+              "Power": -6,
+              "Wealth": -9,
+              "People": 18,
+              "Knowledge": 12
             },
             "nextCardIndex": 19
           },
@@ -1072,20 +1072,20 @@
           "leftChoice": {
             "text": "Open the granaries and ration at once.",
             "effects": {
-              "Power": 5,
-              "Wealth": -20,
+              "Power": 6,
+              "Wealth": -18,
               "People": 15,
               "Knowledge": 0
             },
             "nextCardIndex": 2
           },
           "rightChoice": {
-            "text": "Summon the priests of Amun to divine the gods' will.",
+            "text": "Let them wait while the priests divine the gods' will.",
             "effects": {
-              "Power": 10,
+              "Power": 9,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 10
+              "People": -9,
+              "Knowledge": 13
             },
             "nextCardIndex": 1
           },
@@ -1097,20 +1097,20 @@
           "leftChoice": {
             "text": "Grant the tribute; the gods must be fed.",
             "effects": {
-              "Power": 15,
-              "Wealth": -25,
+              "Power": -11,
+              "Wealth": -20,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": 13
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
             "text": "Refuse \u2014 the people need that grain.",
             "effects": {
-              "Power": -20,
+              "Power": 11,
               "Wealth": 0,
-              "People": 15,
-              "Knowledge": -10
+              "People": 13,
+              "Knowledge": -15
             },
             "nextCardIndex": 4
           },
@@ -1120,24 +1120,24 @@
         {
           "prompt": "The vizier whispers that the granary tallies were counted twice and the numbers do not match. Someone is stealing.",
           "leftChoice": {
-            "text": "Order a secret audit.",
-            "effects": {
-              "Power": 5,
-              "Wealth": 5,
-              "People": 0,
-              "Knowledge": 10
-            },
-            "nextCardIndex": 3
-          },
-          "rightChoice": {
             "text": "There is no time; focus on the flood.",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
-              "People": 5,
-              "Knowledge": 0
+              "Wealth": -9,
+              "People": 7,
+              "Knowledge": 9
             },
             "nextCardIndex": 5
+          },
+          "rightChoice": {
+            "text": "Order a secret audit.",
+            "effects": {
+              "Power": 0,
+              "Wealth": 9,
+              "People": 0,
+              "Knowledge": -9
+            },
+            "nextCardIndex": 3
           },
           "archetype": "advisor",
           "imageUrl": "https://store.swipeverse.app/art/egypt/advisor.webp"
@@ -1147,20 +1147,20 @@
           "leftChoice": {
             "text": "Investigate the overseers personally.",
             "effects": {
-              "Power": 5,
-              "Wealth": 0,
-              "People": -5,
-              "Knowledge": 10
+              "Power": 9,
+              "Wealth": 7,
+              "People": 0,
+              "Knowledge": -9
             },
             "nextCardIndex": 6
           },
           "rightChoice": {
-            "text": "Blame the drought and move on.",
+            "text": "Blame the gods and move on.",
             "effects": {
-              "Power": -5,
-              "Wealth": -10,
-              "People": -10,
-              "Knowledge": 0
+              "Power": -9,
+              "Wealth": -9,
+              "People": 0,
+              "Knowledge": 11
             },
             "nextCardIndex": 5
           },
@@ -1172,20 +1172,20 @@
           "leftChoice": {
             "text": "Send soldiers to silence the preachers.",
             "effects": {
-              "Power": 10,
+              "Power": 13,
               "Wealth": 0,
-              "People": -20,
-              "Knowledge": -5
+              "People": -15,
+              "Knowledge": -11
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Make a public offering to show your devotion.",
             "effects": {
-              "Power": 5,
+              "Power": 0,
               "Wealth": -15,
-              "People": 10,
-              "Knowledge": 10
+              "People": 9,
+              "Knowledge": 13
             },
             "nextCardIndex": 6
           },
@@ -1197,9 +1197,9 @@
           "leftChoice": {
             "text": "Send the palace guard to hunt them.",
             "effects": {
-              "Power": 10,
-              "Wealth": -10,
-              "People": 5,
+              "Power": 9,
+              "Wealth": 7,
+              "People": 0,
               "Knowledge": 0
             },
             "nextCardIndex": 8
@@ -1207,9 +1207,9 @@
           "rightChoice": {
             "text": "Post rewards for their capture among the people.",
             "effects": {
-              "Power": 0,
-              "Wealth": -10,
-              "People": 10,
+              "Power": -7,
+              "Wealth": -11,
+              "People": 15,
               "Knowledge": 0
             },
             "nextCardIndex": 9
@@ -1222,10 +1222,10 @@
           "leftChoice": {
             "text": "Spare him for the names.",
             "effects": {
-              "Power": -5,
-              "Wealth": 10,
-              "People": 0,
-              "Knowledge": 15
+              "Power": -11,
+              "Wealth": 13,
+              "People": -7,
+              "Knowledge": 0
             },
             "nextCardIndex": 8
           },
@@ -1233,9 +1233,9 @@
             "text": "Make an example of him before the city.",
             "effects": {
               "Power": 15,
-              "Wealth": 0,
-              "People": 5,
-              "Knowledge": -10
+              "Wealth": -9,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 5
           },
@@ -1245,20 +1245,20 @@
         {
           "prompt": "The temple crowds swell into a riot at the palace gates. The priests hold back \u2014 for now.",
           "leftChoice": {
-            "text": "Address the mob from the balcony yourself.",
+            "text": "Go out and promise them grain.",
             "effects": {
-              "Power": 10,
-              "Wealth": 0,
-              "People": 10,
-              "Knowledge": -5
+              "Power": 6,
+              "Wealth": -15,
+              "People": 15,
+              "Knowledge": 0
             },
             "nextCardIndex": 8
           },
           "rightChoice": {
             "text": "Bar the gates and wait them out.",
             "effects": {
-              "Power": -10,
-              "Wealth": 5,
+              "Power": -9,
+              "Wealth": 9,
               "People": -15,
               "Knowledge": 0
             },
@@ -1272,19 +1272,19 @@
           "leftChoice": {
             "text": "Accept the gold and hear his terms.",
             "effects": {
-              "Power": -10,
-              "Wealth": 25,
+              "Power": -13,
+              "Wealth": 20,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": -7
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Refuse the gift; Egypt bows to no foreign king.",
             "effects": {
-              "Power": 20,
-              "Wealth": -10,
-              "People": 5,
+              "Power": 11,
+              "Wealth": 0,
+              "People": 7,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -1297,9 +1297,9 @@
           "leftChoice": {
             "text": "Charge in after them.",
             "effects": {
-              "Power": 15,
-              "Wealth": -5,
-              "People": 5,
+              "Power": 9,
+              "Wealth": 9,
+              "People": -7,
               "Knowledge": 0
             },
             "nextCardIndex": 11
@@ -1307,10 +1307,10 @@
           "rightChoice": {
             "text": "Seal the tomb and starve them out.",
             "effects": {
-              "Power": 0,
-              "Wealth": -5,
-              "People": -5,
-              "Knowledge": 10
+              "Power": -7,
+              "Wealth": -7,
+              "People": 0,
+              "Knowledge": 13
             },
             "nextCardIndex": 8
           },
@@ -1322,8 +1322,8 @@
           "leftChoice": {
             "text": "Distribute emergency grain to quell the anger.",
             "effects": {
-              "Power": 5,
-              "Wealth": -25,
+              "Power": -11,
+              "Wealth": -20,
               "People": 20,
               "Knowledge": 0
             },
@@ -1332,10 +1332,10 @@
           "rightChoice": {
             "text": "Crush the revolt with force.",
             "effects": {
-              "Power": 15,
+              "Power": 18,
               "Wealth": 0,
-              "People": -25,
-              "Knowledge": -5
+              "People": -20,
+              "Knowledge": 0
             },
             "nextCardIndex": 13
           },
@@ -1345,12 +1345,12 @@
         {
           "prompt": "The Hittite envoy offers a royal marriage to seal peace \u2014 his princess for your court.",
           "leftChoice": {
-            "text": "Accept the marriage alliance.",
+            "text": "Accept the princess, and her foreign gods.",
             "effects": {
-              "Power": 10,
-              "Wealth": 10,
-              "People": -10,
-              "Knowledge": 5
+              "Power": 6,
+              "Wealth": 13,
+              "People": 0,
+              "Knowledge": -15
             },
             "nextCardIndex": 14
           },
@@ -1358,8 +1358,8 @@
             "text": "Demand tribute from Hatti instead, or war.",
             "effects": {
               "Power": 15,
-              "Wealth": -15,
-              "People": 5,
+              "Wealth": 9,
+              "People": -13,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -1372,20 +1372,20 @@
           "leftChoice": {
             "text": "Award it to the temple to keep the gods content.",
             "effects": {
-              "Power": 5,
-              "Wealth": 10,
-              "People": -15,
-              "Knowledge": 10
+              "Power": 0,
+              "Wealth": -9,
+              "People": -13,
+              "Knowledge": 13
             },
-            "nextCardIndex": 14
+            "nextCardIndex": 13
           },
           "rightChoice": {
             "text": "Award it to the merchant to feed the markets.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
+              "Power": -9,
+              "Wealth": 9,
               "People": 15,
-              "Knowledge": -10
+              "Knowledge": -11
             },
             "nextCardIndex": 15
           },
@@ -1397,9 +1397,9 @@
           "leftChoice": {
             "text": "Open the last royal reserves to them.",
             "effects": {
-              "Power": 5,
-              "Wealth": -30,
-              "People": 25,
+              "Power": 7,
+              "Wealth": -20,
+              "People": 20,
               "Knowledge": 0
             },
             "nextCardIndex": 15
@@ -1407,10 +1407,10 @@
           "rightChoice": {
             "text": "Turn them away; the reserves are sacred.",
             "effects": {
-              "Power": 10,
-              "Wealth": 0,
+              "Power": -7,
+              "Wealth": 11,
               "People": -20,
-              "Knowledge": 5
+              "Knowledge": 11
             },
             "nextCardIndex": 14
           },
@@ -1422,19 +1422,19 @@
           "leftChoice": {
             "text": "Fund the sacred expedition upriver.",
             "effects": {
-              "Power": 10,
-              "Wealth": -20,
+              "Power": 9,
+              "Wealth": -18,
               "People": 0,
-              "Knowledge": 20
+              "Knowledge": 15
             },
             "nextCardIndex": 16
           },
           "rightChoice": {
             "text": "Dismiss it as priestly fantasy.",
             "effects": {
-              "Power": -5,
-              "Wealth": 0,
-              "People": -5,
+              "Power": 0,
+              "Wealth": 11,
+              "People": 7,
               "Knowledge": -15
             },
             "nextCardIndex": 17
@@ -1445,12 +1445,12 @@
         {
           "prompt": "An old scroll in the temple archive describes a hidden granary sealed by your grandfather for a year such as this.",
           "leftChoice": {
-            "text": "Follow the scroll to the sealed vault.",
+            "text": "Take men from the fields to find the vault.",
             "effects": {
-              "Power": 5,
-              "Wealth": 30,
-              "People": 0,
-              "Knowledge": 10
+              "Power": 0,
+              "Wealth": 22,
+              "People": -13,
+              "Knowledge": 7
             },
             "nextCardIndex": 16
           },
@@ -1458,9 +1458,9 @@
             "text": "The vault is a myth; waste no men on it.",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
-              "People": -5,
-              "Knowledge": -5
+              "Wealth": -9,
+              "People": 9,
+              "Knowledge": -7
             },
             "nextCardIndex": 17
           },
@@ -1470,22 +1470,22 @@
         {
           "prompt": "At the source shrine, the priests await your word to begin a rite that has never been recorded as failing \u2014 or succeeding.",
           "leftChoice": {
-            "text": "Perform the rite and stake your name on it.",
+            "text": "Perform the rite with every offering you have.",
             "effects": {
               "Power": 15,
-              "Wealth": -10,
-              "People": 10,
-              "Knowledge": 10
+              "Wealth": -11,
+              "People": 9,
+              "Knowledge": 9
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
-            "text": "Order simpler offerings, taking no great risk.",
+            "text": "Order simpler offerings and save the grain.",
             "effects": {
-              "Power": -5,
-              "Wealth": 0,
-              "People": 5,
-              "Knowledge": 5
+              "Power": -11,
+              "Wealth": 9,
+              "People": -7,
+              "Knowledge": 0
             },
             "nextCardIndex": 17
           },
@@ -1495,11 +1495,11 @@
         {
           "prompt": "The Hittite king's patience thins. His army sits at your border where the harvest that never came should have arrived.",
           "leftChoice": {
-            "text": "Meet him with your assembled army and envoys.",
+            "text": "March your farmers north to face him.",
             "effects": {
-              "Power": 10,
-              "Wealth": -15,
-              "People": -5,
+              "Power": 15,
+              "Wealth": -4,
+              "People": -15,
               "Knowledge": 0
             },
             "nextCardIndex": 18
@@ -1507,9 +1507,9 @@
           "rightChoice": {
             "text": "Send lavish gifts to buy another season of peace.",
             "effects": {
-              "Power": -10,
-              "Wealth": -25,
-              "People": 5,
+              "Power": -13,
+              "Wealth": -15,
+              "People": 11,
               "Knowledge": 0
             },
             "nextCardIndex": 18
@@ -1520,22 +1520,22 @@
         {
           "prompt": "Word comes at dawn: dark clouds gather over the southern mountains, and the river's edge glistens. All Egypt holds its breath.",
           "leftChoice": {
-            "text": "Proclaim the flood's return in your name and lead the offerings.",
+            "text": "Proclaim the flood before the priests can.",
             "effects": {
               "Power": 15,
-              "Wealth": -10,
-              "People": 15,
-              "Knowledge": 5
+              "Wealth": 0,
+              "People": 11,
+              "Knowledge": -11
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Wait in silence until the waters are certain.",
             "effects": {
-              "Power": -5,
+              "Power": -11,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 10
+              "People": -9,
+              "Knowledge": 13
             },
             "nextCardIndex": 19
           },
@@ -1547,19 +1547,19 @@
           "leftChoice": {
             "text": "Give thanks to the gods who spared your people.",
             "effects": {
-              "Power": 5,
+              "Power": -6,
               "Wealth": 0,
-              "People": 10,
-              "Knowledge": 5
+              "People": 9,
+              "Knowledge": 6
             }
           },
           "rightChoice": {
             "text": "Claim the miracle as proof of your divine reign.",
             "effects": {
-              "Power": 15,
+              "Power": 11,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 0
+              "People": 0,
+              "Knowledge": -6
             }
           },
           "archetype": "terminal",
@@ -1607,7 +1607,7 @@
               "Power": 15,
               "Wealth": -5,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 1
           },
@@ -1617,7 +1617,7 @@
               "Power": 10,
               "Wealth": -10,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 2
           },
@@ -1642,7 +1642,7 @@
               "Power": 10,
               "Wealth": -5,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 3
           },
@@ -1657,7 +1657,7 @@
               "Power": -5,
               "Wealth": 10,
               "People": -10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 3
           },
@@ -1682,7 +1682,7 @@
               "Power": -5,
               "Wealth": -5,
               "People": -5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 4
           },
@@ -1707,7 +1707,7 @@
               "Power": 10,
               "Wealth": -5,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 5
           },
@@ -1732,7 +1732,7 @@
               "Power": -10,
               "Wealth": -5,
               "People": 10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 7
           },
@@ -1742,7 +1742,7 @@
               "Power": 5,
               "Wealth": 15,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 6
           },
@@ -1767,7 +1767,7 @@
               "Power": -10,
               "Wealth": -15,
               "People": 20,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 8
           },
@@ -1792,7 +1792,7 @@
               "Power": 5,
               "Wealth": 10,
               "People": -10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 9
           },
@@ -1807,7 +1807,7 @@
               "Power": 5,
               "Wealth": -5,
               "People": -5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 9
           },
@@ -1827,6 +1827,16 @@
         {
           "prompt": "The family curse stirs: mirrors weep, the portraits age, and your own reflection lags a heartbeat behind you.",
           "leftChoice": {
+            "text": "Embrace the curse and its power.",
+            "effects": {
+              "Power": 15,
+              "Wealth": 5,
+              "People": -10,
+              "Knowledge": 12
+            },
+            "nextCardIndex": 10
+          },
+          "rightChoice": {
             "text": "Fight the curse with prayer and iron.",
             "effects": {
               "Power": -10,
@@ -1835,16 +1845,6 @@
               "Knowledge": -5
             },
             "nextCardIndex": 11
-          },
-          "rightChoice": {
-            "text": "Embrace the curse and its power.",
-            "effects": {
-              "Power": 15,
-              "Wealth": 5,
-              "People": -10,
-              "Knowledge": 15
-            },
-            "nextCardIndex": 10
           },
           "archetype": "crisis",
           "imageUrl": "https://store.swipeverse.app/art/gothic/crisis.webp"
@@ -1857,7 +1857,7 @@
               "Power": 5,
               "Wealth": -10,
               "People": 5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 11
           },
@@ -1892,7 +1892,7 @@
               "Power": 10,
               "Wealth": 5,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 13
           },
@@ -1917,7 +1917,7 @@
               "Power": 15,
               "Wealth": 5,
               "People": -10,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 14
           },
@@ -1942,7 +1942,7 @@
               "Power": 10,
               "Wealth": 10,
               "People": -5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 14
           },
@@ -1957,7 +1957,7 @@
               "Power": 5,
               "Wealth": 20,
               "People": -5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 15
           },
@@ -1992,7 +1992,7 @@
               "Power": 10,
               "Wealth": 10,
               "People": -10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 17
           },
@@ -2017,7 +2017,7 @@
               "Power": 15,
               "Wealth": 5,
               "People": -15,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 18
           },
@@ -2042,7 +2042,7 @@
               "Power": 10,
               "Wealth": -5,
               "People": -10,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 16
           },
@@ -2067,7 +2067,7 @@
               "Power": 5,
               "Wealth": 5,
               "People": -5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 19
           },
@@ -2136,9 +2136,9 @@
           "leftChoice": {
             "text": "Muster the levies and march north",
             "effects": {
-              "Power": 10,
-              "Wealth": -15,
-              "People": -10,
+              "Power": 12,
+              "Wealth": -10,
+              "People": -8,
               "Knowledge": 0
             },
             "nextCardIndex": 1
@@ -2146,7 +2146,7 @@
           "rightChoice": {
             "text": "Summon him to court to negotiate",
             "effects": {
-              "Power": -5,
+              "Power": -8,
               "Wealth": 0,
               "People": 0,
               "Knowledge": 10
@@ -2161,9 +2161,9 @@
           "leftChoice": {
             "text": "Press on and hang the deserters",
             "effects": {
-              "Power": 5,
-              "Wealth": -10,
-              "People": -15,
+              "Power": 12,
+              "Wealth": 0,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 3
@@ -2173,7 +2173,7 @@
             "effects": {
               "Power": -10,
               "Wealth": 0,
-              "People": 10,
+              "People": 12,
               "Knowledge": 0
             },
             "nextCardIndex": 3
@@ -2184,22 +2184,22 @@
         {
           "prompt": "The Baron rides into court smiling, and asks that his lands be freed of all crown taxes in exchange for his renewed loyalty.",
           "leftChoice": {
-            "text": "Grant the exemption for peace",
+            "text": "Refuse gold, offer him an empty title",
             "effects": {
-              "Power": 5,
-              "Wealth": -15,
+              "Power": 10,
+              "Wealth": 6,
               "People": 0,
-              "Knowledge": -5
+              "Knowledge": -8
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
-            "text": "Refuse gold, offer him an empty title",
+            "text": "Grant the exemption for peace",
             "effects": {
-              "Power": 10,
-              "Wealth": 0,
-              "People": -5,
-              "Knowledge": 5
+              "Power": -8,
+              "Wealth": -14,
+              "People": 0,
+              "Knowledge": 8
             },
             "nextCardIndex": 3
           },
@@ -2212,8 +2212,8 @@
             "text": "Open the royal granaries to the people",
             "effects": {
               "Power": 0,
-              "Wealth": -20,
-              "People": 20,
+              "Wealth": -16,
+              "People": 16,
               "Knowledge": 0
             },
             "nextCardIndex": 4
@@ -2221,9 +2221,9 @@
           "rightChoice": {
             "text": "Ration tightly and hoard the reserve",
             "effects": {
-              "Power": -5,
-              "Wealth": 10,
-              "People": -15,
+              "Power": 8,
+              "Wealth": 12,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 5
@@ -2236,9 +2236,9 @@
           "leftChoice": {
             "text": "Lower the season's taxes",
             "effects": {
-              "Power": 0,
-              "Wealth": -15,
-              "People": 15,
+              "Power": -5,
+              "Wealth": -12,
+              "People": 14,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -2246,12 +2246,12 @@
           "rightChoice": {
             "text": "Promise aid come spring and send them home",
             "effects": {
-              "Power": -5,
-              "Wealth": 0,
-              "People": -10,
-              "Knowledge": 5
+              "Power": 6,
+              "Wealth": 8,
+              "People": -12,
+              "Knowledge": 0
             },
-            "nextCardIndex": 6
+            "nextCardIndex": 5
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/kingdom/petitioner.webp"
@@ -2261,9 +2261,9 @@
           "leftChoice": {
             "text": "Send the city guard to restore order",
             "effects": {
-              "Power": 10,
+              "Power": 12,
               "Wealth": 0,
-              "People": -20,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 7
@@ -2272,8 +2272,8 @@
             "text": "Distribute grain in the squares at once",
             "effects": {
               "Power": 0,
-              "Wealth": -15,
-              "People": 15,
+              "Wealth": -14,
+              "People": 14,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -2286,20 +2286,20 @@
           "leftChoice": {
             "text": "Order a full investigation",
             "effects": {
-              "Power": -5,
+              "Power": 8,
               "Wealth": 0,
               "People": 0,
-              "Knowledge": 10
+              "Knowledge": -12
             },
             "nextCardIndex": 8
           },
           "rightChoice": {
             "text": "Trust the Chancellor, dismiss her claim",
             "effects": {
-              "Power": 0,
-              "Wealth": 5,
+              "Power": -6,
+              "Wealth": -8,
               "People": 0,
-              "Knowledge": -10
+              "Knowledge": 12
             },
             "nextCardIndex": 9
           },
@@ -2309,24 +2309,24 @@
         {
           "prompt": "The riots harden into open rebellion; a mob raises a banner bearing your rival's arms.",
           "leftChoice": {
-            "text": "Crush the uprising without mercy",
-            "effects": {
-              "Power": 15,
-              "Wealth": 0,
-              "People": -25,
-              "Knowledge": 0
-            },
-            "nextCardIndex": 10
-          },
-          "rightChoice": {
             "text": "Meet the rebel leaders to bargain",
             "effects": {
-              "Power": -10,
+              "Power": -12,
               "Wealth": 0,
-              "People": 15,
+              "People": 14,
               "Knowledge": 5
             },
             "nextCardIndex": 8
+          },
+          "rightChoice": {
+            "text": "Crush the uprising without mercy",
+            "effects": {
+              "Power": 14,
+              "Wealth": 0,
+              "People": -18,
+              "Knowledge": 0
+            },
+            "nextCardIndex": 10
           },
           "archetype": "faction",
           "imageUrl": "https://store.swipeverse.app/art/kingdom/faction.webp"
@@ -2337,21 +2337,21 @@
             "text": "Arrest him publicly and seize his estate",
             "effects": {
               "Power": 10,
-              "Wealth": 10,
-              "People": -5,
-              "Knowledge": 10
+              "Wealth": 8,
+              "People": 8,
+              "Knowledge": -14
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Blackmail him into silent obedience",
             "effects": {
-              "Power": 5,
-              "Wealth": 20,
-              "People": 0,
-              "Knowledge": -10
+              "Power": 0,
+              "Wealth": 14,
+              "People": -8,
+              "Knowledge": 8
             },
-            "nextCardIndex": 11
+            "nextCardIndex": 9
           },
           "archetype": "chain",
           "imageUrl": "https://store.swipeverse.app/art/kingdom/chain.webp"
@@ -2361,10 +2361,10 @@
           "leftChoice": {
             "text": "Send riders to run him down",
             "effects": {
-              "Power": -5,
-              "Wealth": 10,
+              "Power": 8,
+              "Wealth": 8,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": -10
             },
             "nextCardIndex": 11
           },
@@ -2372,9 +2372,9 @@
             "text": "Bury the scandal to save face",
             "effects": {
               "Power": -10,
-              "Wealth": -15,
+              "Wealth": -14,
               "People": 0,
-              "Knowledge": -5
+              "Knowledge": 10
             },
             "nextCardIndex": 11
           },
@@ -2386,9 +2386,9 @@
           "leftChoice": {
             "text": "Proclaim amnesty for those who return home",
             "effects": {
-              "Power": -5,
+              "Power": -10,
               "Wealth": 0,
-              "People": 15,
+              "People": 14,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -2396,9 +2396,9 @@
           "rightChoice": {
             "text": "Garrison the region with iron discipline",
             "effects": {
-              "Power": 10,
-              "Wealth": -15,
-              "People": 0,
+              "Power": 12,
+              "Wealth": -8,
+              "People": -8,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -2412,9 +2412,9 @@
             "text": "Pledge troops and treasure to the cause",
             "effects": {
               "Power": 10,
-              "Wealth": -20,
+              "Wealth": -12,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": 8
             },
             "nextCardIndex": 13
           },
@@ -2422,9 +2422,9 @@
             "text": "Refuse; your realm cannot spare a coin",
             "effects": {
               "Power": -10,
-              "Wealth": 0,
-              "People": 5,
-              "Knowledge": -5
+              "Wealth": 8,
+              "People": 6,
+              "Knowledge": -8
             },
             "nextCardIndex": 12
           },
@@ -2437,18 +2437,18 @@
             "text": "Fund a great cathedral to appease the Church",
             "effects": {
               "Power": 0,
-              "Wealth": -20,
+              "Wealth": -16,
               "People": 10,
-              "Knowledge": 5
+              "Knowledge": 6
             },
             "nextCardIndex": 14
           },
           "rightChoice": {
             "text": "Remind the Church that the crown rules here",
             "effects": {
-              "Power": 15,
+              "Power": 14,
               "Wealth": 0,
-              "People": -5,
+              "People": -6,
               "Knowledge": -10
             },
             "nextCardIndex": 14
@@ -2461,9 +2461,9 @@
           "leftChoice": {
             "text": "Recall the levies to tend the harvest",
             "effects": {
-              "Power": -5,
+              "Power": -10,
               "Wealth": 10,
-              "People": 5,
+              "People": 8,
               "Knowledge": 0
             },
             "nextCardIndex": 14
@@ -2471,8 +2471,8 @@
           "rightChoice": {
             "text": "Let them press on to greater triumph",
             "effects": {
-              "Power": 15,
-              "Wealth": -10,
+              "Power": 14,
+              "Wealth": -6,
               "People": -10,
               "Knowledge": 0
             },
@@ -2486,20 +2486,20 @@
           "leftChoice": {
             "text": "Rule for the baron who kept his oath",
             "effects": {
-              "Power": 5,
+              "Power": 10,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 5
+              "People": 0,
+              "Knowledge": 8
             },
             "nextCardIndex": 16
           },
           "rightChoice": {
-            "text": "Split the river and satisfy neither",
+            "text": "Split the river to save the farms",
             "effects": {
               "Power": -10,
               "Wealth": 0,
-              "People": 0,
-              "Knowledge": 10
+              "People": 12,
+              "Knowledge": -8
             },
             "nextCardIndex": 16
           },
@@ -2512,8 +2512,8 @@
             "text": "Honor him richly and pension him off",
             "effects": {
               "Power": 5,
-              "Wealth": -15,
-              "People": 0,
+              "Wealth": -14,
+              "People": 6,
               "Knowledge": 5
             },
             "nextCardIndex": 16
@@ -2523,8 +2523,8 @@
             "effects": {
               "Power": 10,
               "Wealth": 0,
-              "People": -15,
-              "Knowledge": -5
+              "People": -14,
+              "Knowledge": -8
             },
             "nextCardIndex": 16
           },
@@ -2536,20 +2536,20 @@
           "leftChoice": {
             "text": "Back the spymaster's shadowed counsel",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 5
+              "People": -8,
+              "Knowledge": -10
             },
             "nextCardIndex": 17
           },
           "rightChoice": {
             "text": "Back the Chancellor's steady hand",
             "effects": {
-              "Power": 0,
+              "Power": -6,
               "Wealth": 10,
               "People": 0,
-              "Knowledge": -5
+              "Knowledge": 10
             },
             "nextCardIndex": 17
           },
@@ -2559,14 +2559,14 @@
         {
           "prompt": "A neighboring king offers his daughter's hand, and with her an alliance that would silence the doubters of your claim forever.",
           "leftChoice": {
-            "text": "Accept the marriage alliance",
+            "text": "Accept the match and pay for the wedding",
             "effects": {
-              "Power": 15,
-              "Wealth": 0,
-              "People": -5,
+              "Power": 12,
+              "Wealth": -14,
+              "People": 0,
               "Knowledge": 10
             },
-            "nextCardIndex": 18
+            "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Decline; your throne needs no foreign prop",
@@ -2574,7 +2574,7 @@
               "Power": -10,
               "Wealth": 0,
               "People": 10,
-              "Knowledge": 0
+              "Knowledge": -6
             },
             "nextCardIndex": 18
           },
@@ -2586,8 +2586,8 @@
           "leftChoice": {
             "text": "Meet them upon the field of battle",
             "effects": {
-              "Power": 15,
-              "Wealth": -15,
+              "Power": 14,
+              "Wealth": -12,
               "People": -10,
               "Knowledge": 0
             },
@@ -2596,10 +2596,10 @@
           "rightChoice": {
             "text": "Offer them honor and a seat at your court",
             "effects": {
-              "Power": -5,
+              "Power": -10,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 10
+              "People": 6,
+              "Knowledge": 8
             },
             "nextCardIndex": 19
           },
@@ -4796,19 +4796,19 @@
           "leftChoice": {
             "text": "'Gold before all, lads!'",
             "effects": {
-              "Power": 5,
-              "Wealth": 10,
-              "People": 5,
-              "Knowledge": -5
+              "Power": 6,
+              "Wealth": 11,
+              "People": 6,
+              "Knowledge": -6
             },
             "nextCardIndex": 1
           },
           "rightChoice": {
             "text": "'Every course put to a vote.'",
             "effects": {
-              "Power": -5,
-              "Wealth": -5,
-              "People": 10,
+              "Power": -6,
+              "Wealth": -6,
+              "People": 11,
               "Knowledge": 0
             },
             "nextCardIndex": 1
@@ -4821,9 +4821,9 @@
           "leftChoice": {
             "text": "Come about and give them a broadside",
             "effects": {
-              "Power": 15,
-              "Wealth": 5,
-              "People": -10,
+              "Power": 16,
+              "Wealth": 6,
+              "People": -11,
               "Knowledge": 0
             },
             "nextCardIndex": 2
@@ -4831,10 +4831,10 @@
           "rightChoice": {
             "text": "Slip into the fogbank and vanish",
             "effects": {
-              "Power": -10,
+              "Power": -11,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 10
+              "People": 6,
+              "Knowledge": 11
             },
             "nextCardIndex": 2
           },
@@ -4846,8 +4846,8 @@
           "leftChoice": {
             "text": "Hear the terms in your cabin",
             "effects": {
-              "Power": -10,
-              "Wealth": 5,
+              "Power": -11,
+              "Wealth": 6,
               "People": 0,
               "Knowledge": 0
             },
@@ -4856,9 +4856,9 @@
           "rightChoice": {
             "text": "Run the black flag up and send him home",
             "effects": {
-              "Power": 10,
+              "Power": 11,
               "Wealth": 0,
-              "People": 5,
+              "People": 6,
               "Knowledge": 0
             },
             "nextCardIndex": 5
@@ -4871,9 +4871,9 @@
           "leftChoice": {
             "text": "Take the purse and the strings",
             "effects": {
-              "Power": -15,
-              "Wealth": 15,
-              "People": -10,
+              "Power": -16,
+              "Wealth": 16,
+              "People": -11,
               "Knowledge": 0
             },
             "nextCardIndex": 4
@@ -4881,10 +4881,10 @@
           "rightChoice": {
             "text": "Haggle for a pardon without the informing",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
+              "Power": -6,
+              "Wealth": 6,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": 6
             },
             "nextCardIndex": 4
           },
@@ -4896,9 +4896,9 @@
           "leftChoice": {
             "text": "Call the crew and swear you'd never sell them",
             "effects": {
-              "Power": -5,
-              "Wealth": -5,
-              "People": 10,
+              "Power": -6,
+              "Wealth": -6,
+              "People": 11,
               "Knowledge": 0
             },
             "nextCardIndex": 5
@@ -4906,9 +4906,9 @@
           "rightChoice": {
             "text": "Flog the loudest doubter into silence",
             "effects": {
-              "Power": 15,
+              "Power": 16,
               "Wealth": 0,
-              "People": -15,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 5
@@ -4921,20 +4921,20 @@
           "leftChoice": {
             "text": "Sign the fleet articles with her",
             "effects": {
-              "Power": 5,
-              "Wealth": 10,
-              "People": -5,
-              "Knowledge": -5
+              "Power": 6,
+              "Wealth": 11,
+              "People": -6,
+              "Knowledge": 0
             },
             "nextCardIndex": 6
           },
           "rightChoice": {
             "text": "Keep your ship your own",
             "effects": {
-              "Power": -5,
+              "Power": -6,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 5
+              "People": 6,
+              "Knowledge": 0
             },
             "nextCardIndex": 8
           },
@@ -4946,9 +4946,9 @@
           "leftChoice": {
             "text": "Hand over the gunner",
             "effects": {
-              "Power": -5,
-              "Wealth": 10,
-              "People": -10,
+              "Power": -6,
+              "Wealth": 11,
+              "People": -11,
               "Knowledge": 0
             },
             "nextCardIndex": 7
@@ -4956,12 +4956,12 @@
           "rightChoice": {
             "text": "Refuse and stare her down",
             "effects": {
-              "Power": 10,
-              "Wealth": -5,
-              "People": 5,
+              "Power": 11,
+              "Wealth": -6,
+              "People": 6,
               "Knowledge": 0
             },
-            "nextCardIndex": 7
+            "nextCardIndex": 8
           },
           "archetype": "faction",
           "imageUrl": "https://store.swipeverse.app/art/pirate/faction.webp"
@@ -4971,9 +4971,9 @@
           "leftChoice": {
             "text": "Storm the escort head-on",
             "effects": {
-              "Power": 10,
-              "Wealth": 20,
-              "People": -10,
+              "Power": 11,
+              "Wealth": 15,
+              "People": -11,
               "Knowledge": 0
             },
             "nextCardIndex": 9
@@ -4982,11 +4982,11 @@
             "text": "Pick off the stragglers by night",
             "effects": {
               "Power": 0,
-              "Wealth": 5,
-              "People": 5,
-              "Knowledge": 5
+              "Wealth": 6,
+              "People": 6,
+              "Knowledge": 6
             },
-            "nextCardIndex": 9
+            "nextCardIndex": 8
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/pirate/gamble.webp"
@@ -4996,20 +4996,20 @@
           "leftChoice": {
             "text": "Take her hold and let her burn",
             "effects": {
-              "Power": 5,
-              "Wealth": 15,
-              "People": 5,
-              "Knowledge": -5
+              "Power": 6,
+              "Wealth": 13,
+              "People": 6,
+              "Knowledge": -6
             },
             "nextCardIndex": 9
           },
           "rightChoice": {
             "text": "Spare him for his charts and knowledge",
             "effects": {
-              "Power": -5,
-              "Wealth": -5,
+              "Power": -6,
+              "Wealth": -6,
               "People": 0,
-              "Knowledge": 15
+              "Knowledge": 16
             },
             "nextCardIndex": 9
           },
@@ -5019,24 +5019,24 @@
         {
           "prompt": "You unroll the fabled map to the wreck of the San Cristobal \u2014 and its lower corner, the corner bearing the final bearings, has been torn away.",
           "leftChoice": {
+            "text": "Sail on the bearings you can guess",
+            "effects": {
+              "Power": 6,
+              "Wealth": 0,
+              "People": -6,
+              "Knowledge": -6
+            },
+            "nextCardIndex": 12
+          },
+          "rightChoice": {
             "text": "Comb the port taverns for the missing corner",
             "effects": {
               "Power": 0,
-              "Wealth": -10,
+              "Wealth": -11,
               "People": 0,
-              "Knowledge": 10
+              "Knowledge": 11
             },
             "nextCardIndex": 10
-          },
-          "rightChoice": {
-            "text": "Sail on the bearings you can guess",
-            "effects": {
-              "Power": 5,
-              "Wealth": 0,
-              "People": -5,
-              "Knowledge": -5
-            },
-            "nextCardIndex": 12
           },
           "archetype": "chain",
           "imageUrl": "https://store.swipeverse.app/art/pirate/chain.webp"
@@ -5047,21 +5047,21 @@
             "text": "Pay his price in silver",
             "effects": {
               "Power": 0,
-              "Wealth": -15,
-              "People": 5,
-              "Knowledge": 15
+              "Wealth": -16,
+              "People": 6,
+              "Knowledge": 16
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Put a pistol to his good eye",
             "effects": {
-              "Power": 15,
+              "Power": 16,
               "Wealth": 0,
-              "People": -10,
-              "Knowledge": 10
+              "People": -11,
+              "Knowledge": 11
             },
-            "nextCardIndex": 11
+            "nextCardIndex": 12
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/pirate/petitioner.webp"
@@ -5072,21 +5072,21 @@
             "text": "Anchor in the lee and wait it out",
             "effects": {
               "Power": 0,
-              "Wealth": -5,
-              "People": 5,
-              "Knowledge": 5
+              "Wealth": -6,
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 12
           },
           "rightChoice": {
             "text": "Ride the storm's skirts and press on",
             "effects": {
-              "Power": 5,
+              "Power": 9,
               "Wealth": 0,
-              "People": -10,
-              "Knowledge": 10
+              "People": -11,
+              "Knowledge": 0
             },
-            "nextCardIndex": 12
+            "nextCardIndex": 13
           },
           "archetype": "advisor",
           "imageUrl": "https://store.swipeverse.app/art/pirate/advisor.webp"
@@ -5096,19 +5096,19 @@
           "leftChoice": {
             "text": "Run the guns at full sail",
             "effects": {
-              "Power": 10,
+              "Power": 11,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 5
+              "People": -6,
+              "Knowledge": 0
             },
             "nextCardIndex": 13
           },
           "rightChoice": {
             "text": "Grease a harbor official to look away",
             "effects": {
-              "Power": -5,
-              "Wealth": -20,
-              "People": 5,
+              "Power": -6,
+              "Wealth": -22,
+              "People": 6,
               "Knowledge": 0
             },
             "nextCardIndex": 13
@@ -5121,22 +5121,22 @@
           "leftChoice": {
             "text": "Trust the veterans' deepwater course",
             "effects": {
-              "Power": -5,
+              "Power": -6,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 5
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 14
           },
           "rightChoice": {
             "text": "Let the young bloods run the reef",
             "effects": {
-              "Power": 10,
-              "Wealth": 5,
-              "People": -5,
+              "Power": 11,
+              "Wealth": 6,
+              "People": -6,
               "Knowledge": 0
             },
-            "nextCardIndex": 14
+            "nextCardIndex": 15
           },
           "archetype": "judgement",
           "imageUrl": "https://store.swipeverse.app/art/pirate/judgement.webp"
@@ -5146,19 +5146,19 @@
           "leftChoice": {
             "text": "Read the currents and thread the eye",
             "effects": {
-              "Power": -5,
+              "Power": -6,
               "Wealth": 0,
-              "People": -5,
-              "Knowledge": 10
+              "People": 6,
+              "Knowledge": 11
             },
             "nextCardIndex": 15
           },
           "rightChoice": {
             "text": "Crowd on sail and bull straight through",
             "effects": {
-              "Power": 10,
-              "Wealth": 5,
-              "People": -15,
+              "Power": 11,
+              "Wealth": 6,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 15
@@ -5171,20 +5171,20 @@
           "leftChoice": {
             "text": "Send divers deep and fast for the lot",
             "effects": {
-              "Power": 5,
-              "Wealth": 25,
-              "People": -15,
+              "Power": 6,
+              "Wealth": 22,
+              "People": -16,
               "Knowledge": 0
             },
-            "nextCardIndex": 16
+            "nextCardIndex": 17
           },
           "rightChoice": {
             "text": "Rig careful salvage over days",
             "effects": {
-              "Power": 0,
-              "Wealth": 10,
-              "People": -5,
-              "Knowledge": 5
+              "Power": -6,
+              "Wealth": 9,
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 16
           },
@@ -5196,9 +5196,9 @@
           "leftChoice": {
             "text": "Clear for action and fight them off",
             "effects": {
-              "Power": 15,
-              "Wealth": 5,
-              "People": -10,
+              "Power": 16,
+              "Wealth": -6,
+              "People": -11,
               "Knowledge": 0
             },
             "nextCardIndex": 17
@@ -5206,9 +5206,9 @@
           "rightChoice": {
             "text": "Parley and buy them off with a cut",
             "effects": {
-              "Power": -5,
-              "Wealth": -10,
-              "People": 5,
+              "Power": -6,
+              "Wealth": -11,
+              "People": 6,
               "Knowledge": 0
             },
             "nextCardIndex": 17
@@ -5221,9 +5221,9 @@
           "leftChoice": {
             "text": "Split the shares generously",
             "effects": {
-              "Power": -5,
-              "Wealth": -15,
-              "People": 15,
+              "Power": -6,
+              "Wealth": -16,
+              "People": 16,
               "Knowledge": 0
             },
             "nextCardIndex": 18
@@ -5231,9 +5231,9 @@
           "rightChoice": {
             "text": "Take the captain's double cut",
             "effects": {
-              "Power": 10,
-              "Wealth": 10,
-              "People": -15,
+              "Power": 11,
+              "Wealth": 11,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 18
@@ -5246,9 +5246,9 @@
           "leftChoice": {
             "text": "Take the pardon and swallow the anchor",
             "effects": {
-              "Power": -10,
-              "Wealth": 10,
-              "People": -5,
+              "Power": -11,
+              "Wealth": 11,
+              "People": -6,
               "Knowledge": 0
             },
             "nextCardIndex": 19
@@ -5256,10 +5256,10 @@
           "rightChoice": {
             "text": "Refuse it and sail into the horizon",
             "effects": {
-              "Power": 10,
+              "Power": 11,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 5
+              "People": 6,
+              "Knowledge": 6
             },
             "nextCardIndex": 19
           },
@@ -5936,7 +5936,7 @@
             "text": "Chase the herds across the barrens",
             "effects": {
               "Power": -15,
-              "Wealth": 20,
+              "Wealth": 25,
               "People": 0,
               "Knowledge": 0
             },
@@ -5986,7 +5986,7 @@
             "text": "Grant him the hunt",
             "effects": {
               "Power": -5,
-              "Wealth": 15,
+              "Wealth": 19,
               "People": 5,
               "Knowledge": 0
             },
@@ -6021,7 +6021,7 @@
             "text": "Ration must be equal for all",
             "effects": {
               "Power": 0,
-              "Wealth": 5,
+              "Wealth": 6,
               "People": -10,
               "Knowledge": 0
             },
@@ -6083,24 +6083,24 @@
         {
           "prompt": "A great tusked beast wallows in a frozen ravine \u2014 meat for a whole moon, if it can be taken.",
           "leftChoice": {
-            "text": "Charge it with spears",
-            "effects": {
-              "Power": -20,
-              "Wealth": 30,
-              "People": 0,
-              "Knowledge": 0
-            },
-            "nextCardIndex": 10
-          },
-          "rightChoice": {
             "text": "Trap it with fire and pits",
             "effects": {
               "Power": -5,
-              "Wealth": 15,
+              "Wealth": 19,
               "People": 0,
               "Knowledge": 10
             },
             "nextCardIndex": 12
+          },
+          "rightChoice": {
+            "text": "Charge it with spears",
+            "effects": {
+              "Power": -20,
+              "Wealth": 38,
+              "People": 0,
+              "Knowledge": 0
+            },
+            "nextCardIndex": 10
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/prehistoric/gamble.webp"
@@ -6171,7 +6171,7 @@
             "text": "Send hunters out in the storm",
             "effects": {
               "Power": -15,
-              "Wealth": 15,
+              "Wealth": 19,
               "People": 0,
               "Knowledge": 0
             },
@@ -6196,7 +6196,7 @@
             "text": "Keep it as a hunting outpost",
             "effects": {
               "Power": 0,
-              "Wealth": 15,
+              "Wealth": 19,
               "People": 0,
               "Knowledge": -5
             },
@@ -6271,7 +6271,7 @@
             "text": "Hunt now, learn later",
             "effects": {
               "Power": 0,
-              "Wealth": 15,
+              "Wealth": 19,
               "People": 0,
               "Knowledge": -10
             },
@@ -6283,21 +6283,21 @@
         {
           "prompt": "Fresh grounds lie across a groaning sheet of sea ice that cracks underfoot.",
           "leftChoice": {
-            "text": "Cross while the way is open",
-            "effects": {
-              "Power": -15,
-              "Wealth": 20,
-              "People": -5,
-              "Knowledge": 0
-            },
-            "nextCardIndex": 18
-          },
-          "rightChoice": {
             "text": "Wait for the ice to thicken",
             "effects": {
               "Power": 0,
               "Wealth": -15,
               "People": 5,
+              "Knowledge": 0
+            },
+            "nextCardIndex": 18
+          },
+          "rightChoice": {
+            "text": "Cross while the way is open",
+            "effects": {
+              "Power": -15,
+              "Wealth": 25,
+              "People": -5,
               "Knowledge": 0
             },
             "nextCardIndex": 18
@@ -7425,10 +7425,10 @@
     "name": "The Season",
     "description": "Manage a storied club through a make-or-break season of injuries, egos and boardroom knives.",
     "font": "font-exo",
-    "systemInstruction": "You are a creative storyteller for the interactive fiction game \"SwipeVerse\". You create challenging scenarios themed as \"The Season\". The stats are Leverage, Payroll, The Fans, Scouting.",
+    "systemInstruction": "You are a creative storyteller for the interactive fiction game \"SwipeVerse\". You create challenging scenarios themed as \"The Season\". The stats are Leverage, Club Funds, The Fans, Scouting.",
     "statNames": {
       "Power": "Leverage",
-      "Wealth": "Payroll",
+      "Wealth": "Club Funds",
       "People": "The Fans",
       "Knowledge": "Scouting"
     },
@@ -7457,7 +7457,7 @@
             "text": "Promise a title challenge and spend like you mean it.",
             "effects": {
               "Power": 10,
-              "Wealth": -5,
+              "Wealth": -8,
               "People": 5,
               "Knowledge": -5
             },
@@ -7481,20 +7481,20 @@
           "leftChoice": {
             "text": "Let him walk and bank the wages.",
             "effects": {
-              "Power": -10,
-              "Wealth": 10,
-              "People": -5,
-              "Knowledge": 5
+              "Power": 6,
+              "Wealth": 12,
+              "People": -14,
+              "Knowledge": -5
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
             "text": "Cave and hand him the golden deal.",
             "effects": {
-              "Power": 5,
+              "Power": -8,
               "Wealth": -15,
-              "People": 10,
-              "Knowledge": -5
+              "People": 12,
+              "Knowledge": 0
             },
             "nextCardIndex": 2
           },
@@ -7531,9 +7531,9 @@
           "leftChoice": {
             "text": "Sign the flashy marketable star.",
             "effects": {
-              "Power": 5,
+              "Power": -8,
               "Wealth": -10,
-              "People": 10,
+              "People": 12,
               "Knowledge": -5
             },
             "nextCardIndex": 5
@@ -7541,9 +7541,9 @@
           "rightChoice": {
             "text": "Overrule him with a data-driven bargain.",
             "effects": {
-              "Power": -10,
+              "Power": 10,
               "Wealth": 5,
-              "People": -5,
+              "People": -10,
               "Knowledge": 10
             },
             "nextCardIndex": 4
@@ -7581,17 +7581,17 @@
           "leftChoice": {
             "text": "Dismiss the press; trust your process.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
-              "People": -10,
-              "Knowledge": 10
+              "Power": 8,
+              "Wealth": 0,
+              "People": -12,
+              "Knowledge": 8
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Feed them a bold headline promise.",
             "effects": {
-              "Power": 10,
+              "Power": -8,
               "Wealth": -5,
               "People": 15,
               "Knowledge": -10
@@ -7618,7 +7618,7 @@
             "effects": {
               "Power": 10,
               "Wealth": 5,
-              "People": -20,
+              "People": -18,
               "Knowledge": -5
             },
             "nextCardIndex": 8
@@ -7629,24 +7629,24 @@
         {
           "prompt": "The academy prodigy begs for a first-team chance. The coaches whisper he's a season too raw.",
           "leftChoice": {
-            "text": "Throw him into the starting XI now.",
-            "effects": {
-              "Power": 10,
-              "Wealth": -5,
-              "People": 5,
-              "Knowledge": -10
-            },
-            "nextCardIndex": 9
-          },
-          "rightChoice": {
             "text": "Loan him out to season him quietly.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
-              "People": -5,
-              "Knowledge": 15
+              "Power": 6,
+              "Wealth": -5,
+              "People": -8,
+              "Knowledge": 12
             },
             "nextCardIndex": 8
+          },
+          "rightChoice": {
+            "text": "Throw him into the starting XI now.",
+            "effects": {
+              "Power": -6,
+              "Wealth": 5,
+              "People": 10,
+              "Knowledge": -8
+            },
+            "nextCardIndex": 9
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/sport/petitioner.webp"
@@ -7656,9 +7656,9 @@
           "leftChoice": {
             "text": "Slash bonuses and defer transfers.",
             "effects": {
-              "Power": -5,
+              "Power": 6,
               "Wealth": 15,
-              "People": -10,
+              "People": -12,
               "Knowledge": -5
             },
             "nextCardIndex": 9
@@ -7666,7 +7666,7 @@
           "rightChoice": {
             "text": "Gamble on staying the course.",
             "effects": {
-              "Power": 5,
+              "Power": -8,
               "Wealth": -15,
               "People": 10,
               "Knowledge": 5
@@ -7681,9 +7681,9 @@
           "leftChoice": {
             "text": "Grind out a gritty, ugly win.",
             "effects": {
-              "Power": -10,
+              "Power": 6,
               "Wealth": 10,
-              "People": 10,
+              "People": -12,
               "Knowledge": 5
             },
             "nextCardIndex": 11
@@ -7691,10 +7691,10 @@
           "rightChoice": {
             "text": "Go all-out attacking spectacle.",
             "effects": {
-              "Power": 15,
+              "Power": -5,
               "Wealth": -5,
               "People": 15,
-              "Knowledge": -15
+              "Knowledge": -12
             },
             "nextCardIndex": 10
           },
@@ -7714,12 +7714,12 @@
             "nextCardIndex": 11
           },
           "rightChoice": {
-            "text": "Bury it with a quiet settlement.",
+            "text": "Settle it quietly and keep the star.",
             "effects": {
               "Power": -10,
-              "Wealth": -15,
-              "People": 5,
-              "Knowledge": 10
+              "Wealth": -12,
+              "People": 10,
+              "Knowledge": 6
             },
             "nextCardIndex": 12
           },
@@ -7731,20 +7731,20 @@
           "leftChoice": {
             "text": "Rush the walking wounded back.",
             "effects": {
-              "Power": 5,
-              "Wealth": -10,
+              "Power": 8,
+              "Wealth": -8,
               "People": -10,
-              "Knowledge": -5
+              "Knowledge": -8
             },
             "nextCardIndex": 13
           },
           "rightChoice": {
             "text": "Blood the kids and protect the veterans.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
-              "People": 5,
-              "Knowledge": 15
+              "Power": -8,
+              "Wealth": 6,
+              "People": 8,
+              "Knowledge": 12
             },
             "nextCardIndex": 12
           },
@@ -7757,7 +7757,7 @@
             "text": "Back the fan-favourite captain.",
             "effects": {
               "Power": -5,
-              "Wealth": 5,
+              "Wealth": -5,
               "People": 10,
               "Knowledge": -10
             },
@@ -7767,7 +7767,7 @@
             "text": "Side with the disciplined professional.",
             "effects": {
               "Power": 10,
-              "Wealth": -5,
+              "Wealth": 5,
               "People": -10,
               "Knowledge": 10
             },
@@ -7781,10 +7781,10 @@
           "leftChoice": {
             "text": "Accept the data-analytics partnership.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
-              "People": 5,
-              "Knowledge": 10
+              "Power": -8,
+              "Wealth": 10,
+              "People": -5,
+              "Knowledge": 12
             },
             "nextCardIndex": 15
           },
@@ -7832,9 +7832,9 @@
             "text": "Assert your authority and stand firm.",
             "effects": {
               "Power": 10,
-              "Wealth": -5,
-              "People": -5,
-              "Knowledge": -5
+              "Wealth": 0,
+              "People": -10,
+              "Knowledge": 0
             },
             "nextCardIndex": 17
           },
@@ -7844,7 +7844,7 @@
               "Power": -15,
               "Wealth": 5,
               "People": 15,
-              "Knowledge": 5
+              "Knowledge": 0
             },
             "nextCardIndex": 16
           },
@@ -7858,8 +7858,8 @@
             "effects": {
               "Power": 15,
               "Wealth": -5,
-              "People": -5,
-              "Knowledge": -10
+              "People": -8,
+              "Knowledge": 0
             },
             "nextCardIndex": 17
           },
@@ -7869,7 +7869,7 @@
               "Power": -15,
               "Wealth": 10,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 0
             },
             "nextCardIndex": 18
           },
@@ -7881,9 +7881,9 @@
           "leftChoice": {
             "text": "Trust the squad; project calm belief.",
             "effects": {
-              "Power": -5,
-              "Wealth": 5,
-              "People": 5,
+              "Power": -6,
+              "Wealth": 0,
+              "People": 8,
               "Knowledge": 5
             },
             "nextCardIndex": 19
@@ -7892,9 +7892,9 @@
             "text": "Drill them relentlessly, no mercy.",
             "effects": {
               "Power": 10,
-              "Wealth": -10,
+              "Wealth": 0,
               "People": -10,
-              "Knowledge": 5
+              "Knowledge": -5
             },
             "nextCardIndex": 18
           },
@@ -7906,7 +7906,7 @@
           "leftChoice": {
             "text": "Give them the fairy-tale line.",
             "effects": {
-              "Power": 5,
+              "Power": -6,
               "Wealth": -5,
               "People": 10,
               "Knowledge": -5
@@ -7916,9 +7916,9 @@
           "rightChoice": {
             "text": "Stay guarded and let results talk.",
             "effects": {
-              "Power": -5,
+              "Power": 6,
               "Wealth": 5,
-              "People": -5,
+              "People": -8,
               "Knowledge": 10
             },
             "nextCardIndex": 19
@@ -7986,24 +7986,24 @@
         {
           "prompt": "The Iron Crown's herald clanks into your workshop: 'His Majesty demands a fleet of war engines within the month, Chief Artificer.'",
           "leftChoice": {
-            "text": "Kneel and pledge the engines will fly.",
-            "effects": {
-              "Power": 12,
-              "Wealth": -6,
-              "People": -6,
-              "Knowledge": 0
-            },
-            "nextCardIndex": 1
-          },
-          "rightChoice": {
             "text": "Warn that the aetherium reserves are too thin.",
             "effects": {
-              "Power": -5,
-              "Wealth": 4,
-              "People": 8,
+              "Power": -13,
+              "Wealth": 9,
+              "People": 0,
               "Knowledge": 0
             },
             "nextCardIndex": 2
+          },
+          "rightChoice": {
+            "text": "Kneel and pledge the engines will fly.",
+            "effects": {
+              "Power": 13,
+              "Wealth": -13,
+              "People": 0,
+              "Knowledge": 0
+            },
+            "nextCardIndex": 1
           },
           "archetype": "faction",
           "imageUrl": "https://store.swipeverse.app/art/steampunk/faction.webp"
@@ -8013,19 +8013,19 @@
           "leftChoice": {
             "text": "Broker a measured supply contract.",
             "effects": {
-              "Power": -8,
-              "Wealth": 12,
-              "People": 4,
-              "Knowledge": 3
+              "Power": 0,
+              "Wealth": 11,
+              "People": 7,
+              "Knowledge": -7
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
             "text": "Send guards to seize the vaults by royal decree.",
             "effects": {
-              "Power": 14,
-              "Wealth": 16,
-              "People": -16,
+              "Power": 11,
+              "Wealth": 13,
+              "People": -18,
               "Knowledge": 0
             },
             "nextCardIndex": 4
@@ -8038,19 +8038,19 @@
           "leftChoice": {
             "text": "Lead the repair crews yourself through the vents.",
             "effects": {
-              "Power": 6,
-              "Wealth": -6,
-              "People": 6,
-              "Knowledge": 4
+              "Power": 7,
+              "Wealth": 0,
+              "People": 13,
+              "Knowledge": -9
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
-            "text": "Seal the foundry and let the shift burn out.",
+            "text": "Seal the foundry to save its cells.",
             "effects": {
-              "Power": -4,
-              "Wealth": 8,
-              "People": -12,
+              "Power": -7,
+              "Wealth": 13,
+              "People": -18,
               "Knowledge": 0
             },
             "nextCardIndex": 1
@@ -8063,20 +8063,20 @@
           "leftChoice": {
             "text": "Study it quietly by candlelight.",
             "effects": {
-              "Power": 3,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": 12
+              "Power": -9,
+              "Wealth": 0,
+              "People": 0,
+              "Knowledge": 16
             },
             "nextCardIndex": 5
           },
           "rightChoice": {
-            "text": "Burn it and report the courier to the Crown.",
+            "text": "Report the courier and lock it in the vault.",
             "effects": {
-              "Power": 10,
-              "Wealth": 2,
-              "People": 2,
-              "Knowledge": -10
+              "Power": 13,
+              "Wealth": 0,
+              "People": 0,
+              "Knowledge": -13
             },
             "nextCardIndex": 6
           },
@@ -8088,9 +8088,9 @@
           "leftChoice": {
             "text": "Give her a cell from your stores.",
             "effects": {
-              "Power": -2,
-              "Wealth": -10,
-              "People": 14,
+              "Power": -9,
+              "Wealth": -11,
+              "People": 18,
               "Knowledge": 0
             },
             "nextCardIndex": 5
@@ -8098,9 +8098,9 @@
           "rightChoice": {
             "text": "Refuse; every cell is spoken for by the Crown.",
             "effects": {
-              "Power": 6,
-              "Wealth": 4,
-              "People": -14,
+              "Power": 9,
+              "Wealth": 9,
+              "People": -18,
               "Knowledge": 0
             },
             "nextCardIndex": 3
@@ -8113,20 +8113,20 @@
           "leftChoice": {
             "text": "Cool it with rationed cells and keep testing.",
             "effects": {
-              "Power": -6,
-              "Wealth": 6,
-              "People": 8,
-              "Knowledge": -6
+              "Power": -9,
+              "Wealth": -9,
+              "People": 0,
+              "Knowledge": 13
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Push the output higher to impress the Crown.",
             "effects": {
-              "Power": 8,
-              "Wealth": -10,
-              "People": -6,
-              "Knowledge": 8
+              "Power": 16,
+              "Wealth": -13,
+              "People": 9,
+              "Knowledge": 0
             },
             "nextCardIndex": 8
           },
@@ -8138,9 +8138,9 @@
           "leftChoice": {
             "text": "Prioritize her warships over palace parades.",
             "effects": {
-              "Power": 4,
-              "Wealth": -6,
-              "People": 8,
+              "Power": -13,
+              "Wealth": -9,
+              "People": 16,
               "Knowledge": 0
             },
             "nextCardIndex": 7
@@ -8148,12 +8148,12 @@
           "rightChoice": {
             "text": "Serve the palace first; parades keep the Crown pleased.",
             "effects": {
-              "Power": 8,
-              "Wealth": 2,
-              "People": -10,
+              "Power": 13,
+              "Wealth": 0,
+              "People": -13,
               "Knowledge": 0
             },
-            "nextCardIndex": 7
+            "nextCardIndex": 8
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/steampunk/petitioner.webp"
@@ -8163,20 +8163,20 @@
           "leftChoice": {
             "text": "Share only the safe, incomplete schematics.",
             "effects": {
-              "Power": 8,
-              "Wealth": -6,
-              "People": -6,
-              "Knowledge": 4
+              "Power": 9,
+              "Wealth": 0,
+              "People": 7,
+              "Knowledge": -7
             },
             "nextCardIndex": 9
           },
           "rightChoice": {
             "text": "Hand them the full blueprint for a fortune in cells.",
             "effects": {
-              "Power": -6,
-              "Wealth": 18,
-              "People": 2,
-              "Knowledge": -12
+              "Power": -9,
+              "Wealth": 20,
+              "People": -9,
+              "Knowledge": -18
             },
             "nextCardIndex": 10
           },
@@ -8188,9 +8188,9 @@
           "leftChoice": {
             "text": "Buy the crates and hide the ledgers.",
             "effects": {
-              "Power": -4,
-              "Wealth": 16,
-              "People": -6,
+              "Power": -9,
+              "Wealth": 18,
+              "People": -9,
               "Knowledge": 0
             },
             "nextCardIndex": 9
@@ -8198,9 +8198,9 @@
           "rightChoice": {
             "text": "Turn them away to keep your hands clean.",
             "effects": {
-              "Power": 6,
-              "Wealth": -8,
-              "People": 8,
+              "Power": 9,
+              "Wealth": -11,
+              "People": 9,
               "Knowledge": 0
             },
             "nextCardIndex": 9
@@ -8213,19 +8213,19 @@
           "leftChoice": {
             "text": "Fund the pensions from the war budget.",
             "effects": {
-              "Power": -6,
-              "Wealth": 8,
-              "People": 6,
-              "Knowledge": -8
+              "Power": -11,
+              "Wealth": -11,
+              "People": 16,
+              "Knowledge": 0
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Promise medals instead of coin.",
             "effects": {
-              "Power": 6,
-              "Wealth": 6,
-              "People": -14,
+              "Power": 9,
+              "Wealth": 9,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -8236,21 +8236,21 @@
         {
           "prompt": "Your steam-clerk whispers that the Guild plans a coup once they master your engine.",
           "leftChoice": {
-            "text": "Feed them a sabotaged version of the design.",
+            "text": "Feed them a sabotaged design and tell the Crown.",
             "effects": {
-              "Power": 6,
-              "Wealth": -4,
-              "People": -2,
-              "Knowledge": 6
+              "Power": 13,
+              "Wealth": 0,
+              "People": -9,
+              "Knowledge": -7
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
-            "text": "Ignore the rumor and trust the truce.",
+            "text": "Ignore the rumor and keep trading cells.",
             "effects": {
-              "Power": -8,
-              "Wealth": 6,
-              "People": 4,
+              "Power": -9,
+              "Wealth": 13,
+              "People": 7,
               "Knowledge": 0
             },
             "nextCardIndex": 11
@@ -8263,20 +8263,20 @@
           "leftChoice": {
             "text": "Ignite it at cautious half-throttle.",
             "effects": {
-              "Power": 6,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": 6
+              "Power": -11,
+              "Wealth": 9,
+              "People": 0,
+              "Knowledge": 9
             },
             "nextCardIndex": 13
           },
           "rightChoice": {
             "text": "Open it full; let the Crown witness a miracle.",
             "effects": {
-              "Power": 14,
-              "Wealth": -14,
-              "People": 8,
-              "Knowledge": -6
+              "Power": 16,
+              "Wealth": -16,
+              "People": 0,
+              "Knowledge": -7
             },
             "nextCardIndex": 14
           },
@@ -8288,9 +8288,9 @@
           "leftChoice": {
             "text": "Back the veteran who keeps quotas high.",
             "effects": {
-              "Power": 6,
-              "Wealth": 4,
-              "People": -8,
+              "Power": 11,
+              "Wealth": 7,
+              "People": -13,
               "Knowledge": 0
             },
             "nextCardIndex": 13
@@ -8298,9 +8298,9 @@
           "rightChoice": {
             "text": "Promote the reformer the workers adore.",
             "effects": {
-              "Power": -4,
-              "Wealth": -4,
-              "People": 12,
+              "Power": -9,
+              "Wealth": -7,
+              "People": 16,
               "Knowledge": 0
             },
             "nextCardIndex": 13
@@ -8313,20 +8313,20 @@
           "leftChoice": {
             "text": "Name the courier and surrender a decoy sketch.",
             "effects": {
-              "Power": 6,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": 6
+              "Power": 11,
+              "Wealth": 0,
+              "People": 0,
+              "Knowledge": -9
             },
             "nextCardIndex": 15
           },
           "rightChoice": {
-            "text": "Plead ignorance and shred every record.",
+            "text": "Plead ignorance and hide every record.",
             "effects": {
-              "Power": -8,
-              "Wealth": 4,
-              "People": 6,
-              "Knowledge": -6
+              "Power": -13,
+              "Wealth": 0,
+              "People": 0,
+              "Knowledge": 11
             },
             "nextCardIndex": 16
           },
@@ -8338,9 +8338,9 @@
           "leftChoice": {
             "text": "Take the blame publicly and vow repairs.",
             "effects": {
-              "Power": -8,
-              "Wealth": -6,
-              "People": 10,
+              "Power": -13,
+              "Wealth": -9,
+              "People": 13,
               "Knowledge": 0
             },
             "nextCardIndex": 15
@@ -8348,12 +8348,12 @@
           "rightChoice": {
             "text": "Blame the Guild's inferior cells.",
             "effects": {
-              "Power": 8,
-              "Wealth": 2,
-              "People": -8,
+              "Power": 11,
+              "Wealth": 0,
+              "People": -11,
               "Knowledge": 0
             },
-            "nextCardIndex": 15
+            "nextCardIndex": 16
           },
           "archetype": "crisis",
           "imageUrl": "https://store.swipeverse.app/art/steampunk/crisis.webp"
@@ -8363,20 +8363,20 @@
           "leftChoice": {
             "text": "Design a fail-safe governor in secret.",
             "effects": {
-              "Power": 8,
-              "Wealth": -6,
-              "People": -6,
-              "Knowledge": 4
+              "Power": -9,
+              "Wealth": 0,
+              "People": 7,
+              "Knowledge": 11
             },
             "nextCardIndex": 17
           },
           "rightChoice": {
             "text": "Dismiss the warning; the Crown loves it too much.",
             "effects": {
-              "Power": -4,
-              "Wealth": 8,
-              "People": -6,
-              "Knowledge": -6
+              "Power": 13,
+              "Wealth": -9,
+              "People": 0,
+              "Knowledge": -9
             },
             "nextCardIndex": 18
           },
@@ -8388,9 +8388,9 @@
           "leftChoice": {
             "text": "Return a share and keep the peace.",
             "effects": {
-              "Power": -4,
-              "Wealth": -8,
-              "People": 10,
+              "Power": 0,
+              "Wealth": -13,
+              "People": 13,
               "Knowledge": 0
             },
             "nextCardIndex": 17
@@ -8398,9 +8398,9 @@
           "rightChoice": {
             "text": "Break the strike with royal marines.",
             "effects": {
-              "Power": 10,
-              "Wealth": 4,
-              "People": -14,
+              "Power": 13,
+              "Wealth": 9,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 17
@@ -8413,20 +8413,20 @@
           "leftChoice": {
             "text": "Deliver a stable, limited version.",
             "effects": {
-              "Power": -6,
-              "Wealth": 8,
-              "People": 4,
-              "Knowledge": -6
+              "Power": -11,
+              "Wealth": 11,
+              "People": 7,
+              "Knowledge": 0
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Gamble on decoding the last forbidden page.",
             "effects": {
-              "Power": 6,
-              "Wealth": -6,
-              "People": -4,
-              "Knowledge": 10
+              "Power": 9,
+              "Wealth": 0,
+              "People": -9,
+              "Knowledge": 13
             },
             "nextCardIndex": 18
           },
@@ -8438,20 +8438,20 @@
           "leftChoice": {
             "text": "Complete the perpetual engine, consequences be damned.",
             "effects": {
-              "Power": 8,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": 10
+              "Power": 13,
+              "Wealth": 0,
+              "People": -9,
+              "Knowledge": 13
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Burn the final page and settle for what works.",
             "effects": {
-              "Power": 4,
-              "Wealth": 6,
-              "People": 6,
-              "Knowledge": -12
+              "Power": -11,
+              "Wealth": 7,
+              "People": 9,
+              "Knowledge": -16
             },
             "nextCardIndex": 19
           },
@@ -8518,6 +8518,16 @@
         {
           "prompt": "The resupply sub is six days overdue. Oxygen reserves are thinning, and the crew keeps glancing at the airlock that stays empty. Corporate hasn't answered your last three pings.",
           "leftChoice": {
+            "text": "Break protocol and hail the corporate uplink",
+            "effects": {
+              "Power": -10,
+              "Wealth": 5,
+              "People": 6,
+              "Knowledge": 4
+            },
+            "nextCardIndex": 2
+          },
+          "rightChoice": {
             "text": "Cut air ration and stretch supplies",
             "effects": {
               "Power": 5,
@@ -8526,16 +8536,6 @@
               "Knowledge": 0
             },
             "nextCardIndex": 1
-          },
-          "rightChoice": {
-            "text": "Break protocol and hail the corporate uplink",
-            "effects": {
-              "Power": -10,
-              "Wealth": 5,
-              "People": 5,
-              "Knowledge": 5
-            },
-            "nextCardIndex": 2
           },
           "archetype": "crisis",
           "imageUrl": "https://store.swipeverse.app/art/underwater/crisis.webp"
@@ -8557,8 +8557,8 @@
             "effects": {
               "Power": 10,
               "Wealth": -15,
-              "People": 10,
-              "Knowledge": 5
+              "People": 13,
+              "Knowledge": 4
             },
             "nextCardIndex": 4
           },
@@ -8582,8 +8582,8 @@
             "effects": {
               "Power": -15,
               "Wealth": -5,
-              "People": 15,
-              "Knowledge": 5
+              "People": 19,
+              "Knowledge": 4
             },
             "nextCardIndex": 5
           },
@@ -8597,7 +8597,7 @@
             "effects": {
               "Power": -5,
               "Wealth": 10,
-              "People": 15,
+              "People": 19,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -8623,7 +8623,7 @@
               "Power": 10,
               "Wealth": -5,
               "People": -10,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 7
           },
@@ -8632,8 +8632,8 @@
             "effects": {
               "Power": -5,
               "Wealth": 5,
-              "People": 10,
-              "Knowledge": 10
+              "People": 13,
+              "Knowledge": 8
             },
             "nextCardIndex": 6
           },
@@ -8657,8 +8657,8 @@
             "effects": {
               "Power": -5,
               "Wealth": -5,
-              "People": 5,
-              "Knowledge": 20
+              "People": 6,
+              "Knowledge": 16
             },
             "nextCardIndex": 7
           },
@@ -8672,8 +8672,8 @@
             "effects": {
               "Power": -5,
               "Wealth": -15,
-              "People": 5,
-              "Knowledge": 20
+              "People": 6,
+              "Knowledge": 16
             },
             "nextCardIndex": 9
           },
@@ -8697,7 +8697,7 @@
             "effects": {
               "Power": -10,
               "Wealth": -5,
-              "People": 20,
+              "People": 25,
               "Knowledge": 0
             },
             "nextCardIndex": 10
@@ -8708,7 +8708,7 @@
               "Power": 15,
               "Wealth": 0,
               "People": -20,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 9
           },
@@ -8722,8 +8722,8 @@
             "effects": {
               "Power": 5,
               "Wealth": -15,
-              "People": 10,
-              "Knowledge": 10
+              "People": 13,
+              "Knowledge": 8
             },
             "nextCardIndex": 11
           },
@@ -8733,7 +8733,7 @@
               "Power": 0,
               "Wealth": -10,
               "People": -15,
-              "Knowledge": 30
+              "Knowledge": 24
             },
             "nextCardIndex": 10
           },
@@ -8757,7 +8757,7 @@
             "effects": {
               "Power": -5,
               "Wealth": 5,
-              "People": 10,
+              "People": 13,
               "Knowledge": -5
             },
             "nextCardIndex": 11
@@ -8773,7 +8773,7 @@
               "Power": -5,
               "Wealth": -5,
               "People": -10,
-              "Knowledge": 30
+              "Knowledge": 24
             },
             "nextCardIndex": 14
           },
@@ -8782,7 +8782,7 @@
             "effects": {
               "Power": 5,
               "Wealth": 10,
-              "People": 5,
+              "People": 6,
               "Knowledge": -15
             },
             "nextCardIndex": 13
@@ -8797,8 +8797,8 @@
             "effects": {
               "Power": 5,
               "Wealth": -10,
-              "People": 15,
-              "Knowledge": 5
+              "People": 19,
+              "Knowledge": 4
             },
             "nextCardIndex": 15
           },
@@ -8823,7 +8823,7 @@
               "Power": 0,
               "Wealth": 25,
               "People": -15,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 16
           },
@@ -8832,8 +8832,8 @@
             "effects": {
               "Power": -5,
               "Wealth": -10,
-              "People": 15,
-              "Knowledge": 5
+              "People": 19,
+              "Knowledge": 4
             },
             "nextCardIndex": 15
           },
@@ -8848,7 +8848,7 @@
               "Power": -5,
               "Wealth": -10,
               "People": -5,
-              "Knowledge": 30
+              "Knowledge": 24
             },
             "nextCardIndex": 17
           },
@@ -8857,7 +8857,7 @@
             "effects": {
               "Power": 10,
               "Wealth": 5,
-              "People": 15,
+              "People": 19,
               "Knowledge": -15
             },
             "nextCardIndex": 16
@@ -8873,7 +8873,7 @@
               "Power": 15,
               "Wealth": -15,
               "People": -10,
-              "Knowledge": 25
+              "Knowledge": 20
             },
             "nextCardIndex": 18
           },
@@ -8882,8 +8882,8 @@
             "effects": {
               "Power": -5,
               "Wealth": -5,
-              "People": 10,
-              "Knowledge": 15
+              "People": 13,
+              "Knowledge": 12
             },
             "nextCardIndex": 17
           },
@@ -8907,8 +8907,8 @@
             "effects": {
               "Power": -10,
               "Wealth": -15,
-              "People": 5,
-              "Knowledge": 25
+              "People": 6,
+              "Knowledge": 20
             },
             "nextCardIndex": 18
           },
@@ -8922,7 +8922,7 @@
             "effects": {
               "Power": 5,
               "Wealth": -20,
-              "People": 15,
+              "People": 19,
               "Knowledge": -5
             },
             "nextCardIndex": 18
@@ -8933,7 +8933,7 @@
               "Power": 0,
               "Wealth": -10,
               "People": -15,
-              "Knowledge": 25
+              "Knowledge": 20
             }
           },
           "archetype": "crisis",
@@ -8946,8 +8946,8 @@
             "effects": {
               "Power": 5,
               "Wealth": -15,
-              "People": 20,
-              "Knowledge": 5
+              "People": 25,
+              "Knowledge": 4
             }
           },
           "rightChoice": {
@@ -8955,8 +8955,8 @@
             "effects": {
               "Power": 10,
               "Wealth": -5,
-              "People": 5,
-              "Knowledge": 15
+              "People": 6,
+              "Knowledge": 12
             }
           },
           "archetype": "chain",
@@ -8969,8 +8969,8 @@
             "effects": {
               "Power": 5,
               "Wealth": 10,
-              "People": 10,
-              "Knowledge": 5
+              "People": 13,
+              "Knowledge": 4
             }
           },
           "rightChoice": {
@@ -8978,8 +8978,8 @@
             "effects": {
               "Power": 10,
               "Wealth": 0,
-              "People": 5,
-              "Knowledge": 15
+              "People": 6,
+              "Knowledge": 12
             }
           },
           "archetype": "terminal",
@@ -11153,16 +11153,16 @@
             "text": "Raise a friends-and-family pre-seed",
             "effects": {
               "Power": -15,
-              "Wealth": 25,
+              "Wealth": 20,
               "People": 0,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 1
           },
           "rightChoice": {
             "text": "Bootstrap on your own savings",
             "effects": {
-              "Power": 15,
+              "Power": 19,
               "Wealth": -5,
               "People": 5,
               "Knowledge": 0
@@ -11177,10 +11177,10 @@
           "leftChoice": {
             "text": "Penetration pricing to grab share",
             "effects": {
-              "Power": 3,
+              "Power": 4,
               "Wealth": -12,
               "People": 0,
-              "Knowledge": 12
+              "Knowledge": 10
             },
             "nextCardIndex": 2
           },
@@ -11188,9 +11188,9 @@
             "text": "Value-based premium pricing",
             "effects": {
               "Power": 0,
-              "Wealth": 15,
+              "Wealth": 12,
               "People": -2,
-              "Knowledge": -3
+              "Knowledge": -4
             },
             "nextCardIndex": 3
           },
@@ -11200,24 +11200,24 @@
         {
           "prompt": "Growth is slow. Your instinct is to buy attention, but your product still has rough edges. Spending on marketing an unfinished product just amplifies churn \u2014 the opportunity cost is the fix you didn't ship.",
           "leftChoice": {
-            "text": "Pour cash into paid acquisition",
-            "effects": {
-              "Power": 0,
-              "Wealth": -15,
-              "People": -3,
-              "Knowledge": 8
-            },
-            "nextCardIndex": 4
-          },
-          "rightChoice": {
             "text": "Polish the product before scaling spend",
             "effects": {
               "Power": 0,
               "Wealth": -5,
               "People": 5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 3
+          },
+          "rightChoice": {
+            "text": "Pour cash into paid acquisition",
+            "effects": {
+              "Power": 0,
+              "Wealth": -15,
+              "People": -3,
+              "Knowledge": 6
+            },
+            "nextCardIndex": 4
           },
           "archetype": "chain",
           "imageUrl": "https://store.swipeverse.app/art/business/chain.webp"
@@ -11228,17 +11228,17 @@
             "text": "Sign for the full round and board seats",
             "effects": {
               "Power": -25,
-              "Wealth": 30,
+              "Wealth": 24,
               "People": 0,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 4
           },
           "rightChoice": {
             "text": "Negotiate a smaller round, keep control",
             "effects": {
-              "Power": 8,
-              "Wealth": 10,
+              "Power": 10,
+              "Wealth": 8,
               "People": 0,
               "Knowledge": 2
             },
@@ -11255,17 +11255,17 @@
               "Power": -10,
               "Wealth": 0,
               "People": 15,
-              "Knowledge": -3
+              "Knowledge": -4
             },
             "nextCardIndex": 5
           },
           "rightChoice": {
             "text": "Insist on a weighted split with vesting",
             "effects": {
-              "Power": 12,
+              "Power": 15,
               "Wealth": 0,
               "People": -15,
-              "Knowledge": 8
+              "Knowledge": 6
             },
             "nextCardIndex": 6
           },
@@ -11277,10 +11277,10 @@
           "leftChoice": {
             "text": "Hire the experienced senior",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": -15,
               "People": 3,
-              "Knowledge": 12
+              "Knowledge": 10
             },
             "nextCardIndex": 6
           },
@@ -11303,19 +11303,19 @@
             "text": "Sign the lucrative exclusive deal",
             "effects": {
               "Power": -10,
-              "Wealth": 25,
+              "Wealth": 20,
               "People": 0,
-              "Knowledge": -8
+              "Knowledge": -10
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Decline, keep your pipeline diverse",
             "effects": {
-              "Power": 8,
+              "Power": 10,
               "Wealth": -8,
               "People": 0,
-              "Knowledge": 8
+              "Knowledge": 6
             },
             "nextCardIndex": 8
           },
@@ -11330,17 +11330,17 @@
               "Power": -3,
               "Wealth": -10,
               "People": -8,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 8
           },
           "rightChoice": {
             "text": "Persevere and double down",
             "effects": {
-              "Power": 5,
+              "Power": 6,
               "Wealth": -5,
               "People": 8,
-              "Knowledge": -5
+              "Knowledge": -6
             },
             "nextCardIndex": 9
           },
@@ -11353,9 +11353,9 @@
             "text": "Factor receivables to free up cash",
             "effects": {
               "Power": -3,
-              "Wealth": 15,
+              "Wealth": 12,
               "People": 0,
-              "Knowledge": 8
+              "Knowledge": 6
             },
             "nextCardIndex": 10
           },
@@ -11365,7 +11365,7 @@
               "Power": 0,
               "Wealth": -15,
               "People": 3,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 9
           },
@@ -11380,7 +11380,7 @@
               "Power": 0,
               "Wealth": -12,
               "People": 0,
-              "Knowledge": 12
+              "Knowledge": 10
             },
             "nextCardIndex": 10
           },
@@ -11388,9 +11388,9 @@
             "text": "Require a paid trial from day one",
             "effects": {
               "Power": 0,
-              "Wealth": 12,
+              "Wealth": 10,
               "People": -2,
-              "Knowledge": -5
+              "Knowledge": -6
             },
             "nextCardIndex": 11
           },
@@ -11402,10 +11402,10 @@
           "leftChoice": {
             "text": "Cut costs, including a small layoff",
             "effects": {
-              "Power": 3,
-              "Wealth": 18,
+              "Power": 4,
+              "Wealth": 14,
               "People": -15,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 11
           },
@@ -11415,7 +11415,7 @@
               "Power": 0,
               "Wealth": -12,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 12
           },
@@ -11428,19 +11428,19 @@
             "text": "Take the convertible note",
             "effects": {
               "Power": -12,
-              "Wealth": 22,
+              "Wealth": 18,
               "People": 0,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 12
           },
           "rightChoice": {
             "text": "Stay lean and skip the money",
             "effects": {
-              "Power": 8,
+              "Power": 10,
               "Wealth": -8,
               "People": 2,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 13
           },
@@ -11462,10 +11462,10 @@
           "rightChoice": {
             "text": "Let them leave, redistribute the load",
             "effects": {
-              "Power": 3,
-              "Wealth": 5,
+              "Power": 4,
+              "Wealth": 4,
               "People": -10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 14
           },
@@ -11478,19 +11478,19 @@
             "text": "Build the custom feature",
             "effects": {
               "Power": -3,
-              "Wealth": 12,
+              "Wealth": 10,
               "People": -5,
-              "Knowledge": -8
+              "Knowledge": -10
             },
             "nextCardIndex": 14
           },
           "rightChoice": {
             "text": "Hold the line on your roadmap",
             "effects": {
-              "Power": 3,
+              "Power": 4,
               "Wealth": -8,
               "People": 5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 15
           },
@@ -11505,7 +11505,7 @@
               "Power": -3,
               "Wealth": -12,
               "People": 3,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 15
           },
@@ -11515,7 +11515,7 @@
               "Power": 0,
               "Wealth": -3,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 16
           },
@@ -11528,19 +11528,19 @@
             "text": "Accept the early exit",
             "effects": {
               "Power": -15,
-              "Wealth": 20,
+              "Wealth": 16,
               "People": -5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
             "text": "Reject it and keep building",
             "effects": {
-              "Power": 10,
+              "Power": 13,
               "Wealth": -5,
               "People": 3,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 16
           },
@@ -11552,10 +11552,10 @@
           "leftChoice": {
             "text": "Scale the sales org aggressively",
             "effects": {
-              "Power": 3,
+              "Power": 4,
               "Wealth": -18,
               "People": -3,
-              "Knowledge": -5
+              "Knowledge": -6
             },
             "nextCardIndex": 17
           },
@@ -11565,7 +11565,7 @@
               "Power": 0,
               "Wealth": -5,
               "People": 5,
-              "Knowledge": 12
+              "Knowledge": 10
             },
             "nextCardIndex": 18
           },
@@ -11578,9 +11578,9 @@
             "text": "Accept the down round",
             "effects": {
               "Power": -18,
-              "Wealth": 25,
+              "Wealth": 20,
               "People": -8,
-              "Knowledge": 3
+              "Knowledge": 2
             },
             "nextCardIndex": 18
           },
@@ -11588,9 +11588,9 @@
             "text": "Take the insider bridge loan",
             "effects": {
               "Power": -5,
-              "Wealth": 12,
+              "Wealth": 10,
               "People": 3,
-              "Knowledge": -3
+              "Knowledge": -4
             },
             "nextCardIndex": 18
           },
@@ -11603,19 +11603,19 @@
             "text": "Take the large Series A for hypergrowth",
             "effects": {
               "Power": -15,
-              "Wealth": 25,
+              "Wealth": 20,
               "People": 3,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Raise modestly, grow sustainably",
             "effects": {
-              "Power": 10,
-              "Wealth": 8,
+              "Power": 13,
+              "Wealth": 6,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 19
           },
@@ -12237,7 +12237,7 @@
               "Power": -5,
               "Wealth": -10,
               "People": 5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 2
           },
@@ -12252,7 +12252,7 @@
               "Power": 10,
               "Wealth": -15,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 3
           },
@@ -12262,7 +12262,7 @@
               "Power": -5,
               "Wealth": 10,
               "People": 5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 4
           },
@@ -12287,7 +12287,7 @@
               "Power": -10,
               "Wealth": -10,
               "People": 10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 4
           },
@@ -12312,7 +12312,7 @@
               "Power": -10,
               "Wealth": -15,
               "People": 10,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 6
           },
@@ -12327,7 +12327,7 @@
               "Power": 5,
               "Wealth": -15,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 5
           },
@@ -12337,7 +12337,7 @@
               "Power": 5,
               "Wealth": 10,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 6
           },
@@ -12347,16 +12347,6 @@
         {
           "prompt": "The deadline screams and PRs are piling up unreviewed. Mandating review slows everyone; skipping it lets bugs slip straight to main.",
           "leftChoice": {
-            "text": "Mandate code review on everything",
-            "effects": {
-              "Power": 5,
-              "Wealth": -10,
-              "People": -5,
-              "Knowledge": 20
-            },
-            "nextCardIndex": 7
-          },
-          "rightChoice": {
             "text": "Waive reviews to hit the date",
             "effects": {
               "Power": 5,
@@ -12365,6 +12355,16 @@
               "Knowledge": -20
             },
             "nextCardIndex": 8
+          },
+          "rightChoice": {
+            "text": "Mandate code review on everything",
+            "effects": {
+              "Power": 5,
+              "Wealth": -10,
+              "People": -5,
+              "Knowledge": 16
+            },
+            "nextCardIndex": 7
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/university/petitioner.webp"
@@ -12377,7 +12377,7 @@
               "Power": -5,
               "Wealth": -15,
               "People": 5,
-              "Knowledge": 25
+              "Knowledge": 20
             },
             "nextCardIndex": 7
           },
@@ -12402,7 +12402,7 @@
               "Power": 10,
               "Wealth": -20,
               "People": -10,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 9
           },
@@ -12412,7 +12412,7 @@
               "Power": -5,
               "Wealth": 5,
               "People": 10,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 10
           },
@@ -12437,7 +12437,7 @@
               "Power": -5,
               "Wealth": -10,
               "People": 10,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 10
           },
@@ -12462,7 +12462,7 @@
               "Power": 10,
               "Wealth": -20,
               "People": -5,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 12
           },
@@ -12477,7 +12477,7 @@
               "Power": -5,
               "Wealth": -10,
               "People": 15,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 11
           },
@@ -12512,7 +12512,7 @@
               "Power": -5,
               "Wealth": -5,
               "People": 10,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 14
           },
@@ -12527,7 +12527,7 @@
               "Power": -5,
               "Wealth": -15,
               "People": 5,
-              "Knowledge": 20
+              "Knowledge": 16
             },
             "nextCardIndex": 13
           },
@@ -12562,7 +12562,7 @@
               "Power": 5,
               "Wealth": -10,
               "People": 5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 16
           },
@@ -12587,7 +12587,7 @@
               "Power": -10,
               "Wealth": 10,
               "People": 10,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 16
           },
@@ -12602,7 +12602,7 @@
               "Power": -10,
               "Wealth": -20,
               "People": 5,
-              "Knowledge": 20
+              "Knowledge": 16
             },
             "nextCardIndex": 17
           },
@@ -12627,7 +12627,7 @@
               "Power": 5,
               "Wealth": -5,
               "People": 20,
-              "Knowledge": 10
+              "Knowledge": 8
             },
             "nextCardIndex": 17
           },
@@ -12652,7 +12652,7 @@
               "Power": 5,
               "Wealth": -10,
               "People": 5,
-              "Knowledge": 15
+              "Knowledge": 12
             },
             "nextCardIndex": 19
           },
@@ -12677,7 +12677,7 @@
               "Power": -5,
               "Wealth": -15,
               "People": 20,
-              "Knowledge": 5
+              "Knowledge": 4
             },
             "nextCardIndex": 19
           },
@@ -12702,7 +12702,7 @@
               "Power": 5,
               "Wealth": 5,
               "People": 5,
-              "Knowledge": 5
+              "Knowledge": 4
             }
           },
           "rightChoice": {
@@ -12756,20 +12756,20 @@
           "leftChoice": {
             "text": "Leave it for now, plan a proper fix",
             "effects": {
-              "Power": -8,
+              "Power": -10,
               "Wealth": 0,
-              "People": 6,
-              "Knowledge": 6
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 1
           },
           "rightChoice": {
             "text": "Ban shared logins immediately",
             "effects": {
-              "Power": 10,
-              "Wealth": -6,
-              "People": -8,
-              "Knowledge": -8
+              "Power": 12,
+              "Wealth": -8,
+              "People": -10,
+              "Knowledge": -10
             },
             "nextCardIndex": 1
           },
@@ -12781,19 +12781,19 @@
           "leftChoice": {
             "text": "Do a quick basic check first",
             "effects": {
-              "Power": 8,
-              "Wealth": -2,
-              "People": -6,
-              "Knowledge": -4
+              "Power": 10,
+              "Wealth": -5,
+              "People": -8,
+              "Knowledge": -8
             },
             "nextCardIndex": 2
           },
           "rightChoice": {
             "text": "Grant full access to keep Dave happy",
             "effects": {
-              "Power": -10,
+              "Power": -12,
               "Wealth": 0,
-              "People": 8,
+              "People": 10,
               "Knowledge": 10
             },
             "nextCardIndex": 2
@@ -12806,10 +12806,10 @@
           "leftChoice": {
             "text": "Disable the old accounts today",
             "effects": {
-              "Power": 2,
-              "Wealth": -2,
-              "People": 2,
-              "Knowledge": -4
+              "Power": 12,
+              "Wealth": -4,
+              "People": 0,
+              "Knowledge": -8
             },
             "nextCardIndex": 3
           },
@@ -12818,8 +12818,8 @@
             "effects": {
               "Power": -12,
               "Wealth": 0,
-              "People": 2,
-              "Knowledge": 6
+              "People": 6,
+              "Knowledge": 8
             },
             "nextCardIndex": 3
           },
@@ -12829,24 +12829,24 @@
         {
           "prompt": "Sales lead Marco corners you. 'I close deals from my personal Gmail \u2014 it's fast and clients love it. The company email is clunky and I don't have time to relearn everything this quarter.'",
           "leftChoice": {
-            "text": "Tolerate his Gmail for now",
-            "effects": {
-              "Power": -6,
-              "Wealth": 0,
-              "People": 4,
-              "Knowledge": 8
-            },
-            "nextCardIndex": 4
-          },
-          "rightChoice": {
             "text": "Move him onto company email now",
             "effects": {
-              "Power": 8,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": -6
+              "Power": 10,
+              "Wealth": -10,
+              "People": -8,
+              "Knowledge": -8
             },
             "nextCardIndex": 5
+          },
+          "rightChoice": {
+            "text": "Tolerate his Gmail for now",
+            "effects": {
+              "Power": -10,
+              "Wealth": 0,
+              "People": 8,
+              "Knowledge": 10
+            },
+            "nextCardIndex": 4
           },
           "archetype": "petitioner",
           "imageUrl": "https://store.swipeverse.app/art/cybersecurity/petitioner.webp"
@@ -12856,10 +12856,10 @@
           "leftChoice": {
             "text": "Quarantine it, don't plug it in",
             "effects": {
-              "Power": 4,
-              "Wealth": -2,
-              "People": -4,
-              "Knowledge": -4
+              "Power": 10,
+              "Wealth": 0,
+              "People": 0,
+              "Knowledge": -5
             },
             "nextCardIndex": 5
           },
@@ -12868,8 +12868,8 @@
             "effects": {
               "Power": -14,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 2
+              "People": 8,
+              "Knowledge": 6
             },
             "nextCardIndex": 6
           },
@@ -12881,19 +12881,19 @@
           "leftChoice": {
             "text": "Buy the basic protection",
             "effects": {
-              "Power": 4,
-              "Wealth": -2,
-              "People": 2,
-              "Knowledge": 2
+              "Power": 8,
+              "Wealth": -10,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 6
           },
           "rightChoice": {
             "text": "Decline and save the money",
             "effects": {
-              "Power": -8,
-              "Wealth": 6,
-              "People": -2,
+              "Power": -10,
+              "Wealth": 10,
+              "People": 0,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -12906,20 +12906,20 @@
           "leftChoice": {
             "text": "Be honest and admit the gaps",
             "effects": {
-              "Power": 2,
-              "Wealth": -2,
-              "People": 4,
-              "Knowledge": -6
+              "Power": 6,
+              "Wealth": -6,
+              "People": 10,
+              "Knowledge": -10
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Talk it up to look organised",
             "effects": {
-              "Power": -4,
-              "Wealth": 0,
-              "People": -6,
-              "Knowledge": 4
+              "Power": -8,
+              "Wealth": 6,
+              "People": -8,
+              "Knowledge": 10
             },
             "nextCardIndex": 7
           },
@@ -12929,24 +12929,24 @@
         {
           "prompt": "Friday, 4:45pm. Journalist Jordan rings. 'I've heard your company may have leaked customer details. I'm filing in an hour \u2014 got a comment before the weekend?' Your whole team is halfway out the door.",
           "leftChoice": {
+            "text": "Say 'no comment' and stall",
+            "effects": {
+              "Power": 0,
+              "Wealth": 6,
+              "People": -12,
+              "Knowledge": 8
+            },
+            "nextCardIndex": 9
+          },
+          "rightChoice": {
             "text": "Give an honest, short statement",
             "effects": {
               "Power": 0,
-              "Wealth": 2,
-              "People": 4,
-              "Knowledge": -4
+              "Wealth": -6,
+              "People": 10,
+              "Knowledge": -8
             },
             "nextCardIndex": 8
-          },
-          "rightChoice": {
-            "text": "Say 'no comment' and stall",
-            "effects": {
-              "Power": 2,
-              "Wealth": 0,
-              "People": -8,
-              "Knowledge": 4
-            },
-            "nextCardIndex": 9
           },
           "archetype": "crisis",
           "imageUrl": "https://store.swipeverse.app/art/cybersecurity/crisis.webp"
@@ -12956,20 +12956,20 @@
           "leftChoice": {
             "text": "Explain honestly, including limits",
             "effects": {
-              "Power": 2,
-              "Wealth": -2,
+              "Power": 6,
+              "Wealth": -5,
               "People": 6,
-              "Knowledge": -4
+              "Knowledge": -8
             },
             "nextCardIndex": 9
           },
           "rightChoice": {
             "text": "Reassure her it's totally safe",
             "effects": {
-              "Power": -2,
+              "Power": -10,
               "Wealth": 0,
-              "People": 8,
-              "Knowledge": 2
+              "People": 10,
+              "Knowledge": 6
             },
             "nextCardIndex": 9
           },
@@ -12981,20 +12981,20 @@
           "leftChoice": {
             "text": "Alert all staff straight away",
             "effects": {
-              "Power": 4,
-              "Wealth": -2,
-              "People": -4,
-              "Knowledge": -6
+              "Power": 12,
+              "Wealth": 0,
+              "People": -8,
+              "Knowledge": -10
             },
             "nextCardIndex": 10
           },
           "rightChoice": {
             "text": "Handle it quietly, don't alarm folk",
             "effects": {
-              "Power": -8,
+              "Power": -12,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 2
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 11
           },
@@ -13006,20 +13006,20 @@
           "leftChoice": {
             "text": "Reset the affected credentials now",
             "effects": {
-              "Power": 2,
-              "Wealth": -2,
-              "People": -2,
-              "Knowledge": -4
+              "Power": 10,
+              "Wealth": -5,
+              "People": -8,
+              "Knowledge": -8
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Assume it's fine and just watch",
             "effects": {
-              "Power": -10,
+              "Power": -12,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 4
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 11
           },
@@ -13031,10 +13031,10 @@
           "leftChoice": {
             "text": "Fund proper backups",
             "effects": {
-              "Power": 2,
-              "Wealth": -4,
-              "People": 2,
-              "Knowledge": 2
+              "Power": 12,
+              "Wealth": -16,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 12
           },
@@ -13042,8 +13042,8 @@
             "text": "Skip it for now and hope",
             "effects": {
               "Power": -12,
-              "Wealth": 4,
-              "People": -2,
+              "Wealth": 12,
+              "People": 0,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -13056,22 +13056,22 @@
           "leftChoice": {
             "text": "Set a moderate, sensible rule",
             "effects": {
-              "Power": -4,
+              "Power": -8,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 6
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 13
           },
           "rightChoice": {
             "text": "Demand long passwords, changed monthly",
             "effects": {
-              "Power": 10,
-              "Wealth": -2,
-              "People": -8,
-              "Knowledge": -10
+              "Power": 12,
+              "Wealth": -4,
+              "People": -12,
+              "Knowledge": -12
             },
-            "nextCardIndex": 13
+            "nextCardIndex": 15
           },
           "archetype": "faction",
           "imageUrl": "https://store.swipeverse.app/art/cybersecurity/faction.webp"
@@ -13081,20 +13081,20 @@
           "leftChoice": {
             "text": "Roll out MFA for everyone",
             "effects": {
-              "Power": 4,
-              "Wealth": -4,
-              "People": -6,
-              "Knowledge": -6
+              "Power": 14,
+              "Wealth": -8,
+              "People": -8,
+              "Knowledge": -8
             },
             "nextCardIndex": 14
           },
           "rightChoice": {
             "text": "Postpone it, too much hassle now",
             "effects": {
-              "Power": -8,
-              "Wealth": 2,
-              "People": 6,
-              "Knowledge": 6
+              "Power": -12,
+              "Wealth": 8,
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 14
           },
@@ -13106,20 +13106,20 @@
           "leftChoice": {
             "text": "Set up a separate guest Wi-Fi",
             "effects": {
-              "Power": 4,
-              "Wealth": -4,
-              "People": 2,
-              "Knowledge": 2
+              "Power": 10,
+              "Wealth": -12,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 15
           },
           "rightChoice": {
             "text": "Keep sharing the main Wi-Fi",
             "effects": {
-              "Power": -8,
-              "Wealth": 2,
-              "People": 4,
-              "Knowledge": 4
+              "Power": -10,
+              "Wealth": 6,
+              "People": 5,
+              "Knowledge": 8
             },
             "nextCardIndex": 15
           },
@@ -13131,20 +13131,20 @@
           "leftChoice": {
             "text": "Ease off on a few controls",
             "effects": {
-              "Power": -8,
+              "Power": -12,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 8
+              "People": 10,
+              "Knowledge": 10
             },
             "nextCardIndex": 16
           },
           "rightChoice": {
             "text": "Hold firm on every control",
             "effects": {
-              "Power": 8,
+              "Power": 12,
               "Wealth": 0,
-              "People": -10,
-              "Knowledge": -8
+              "People": -14,
+              "Knowledge": -10
             },
             "nextCardIndex": 17
           },
@@ -13156,20 +13156,20 @@
           "leftChoice": {
             "text": "Invest sensibly in essentials",
             "effects": {
-              "Power": 2,
-              "Wealth": -6,
-              "People": 2,
-              "Knowledge": -2
+              "Power": 10,
+              "Wealth": -14,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 17
           },
           "rightChoice": {
             "text": "Cut spending to please Dave",
             "effects": {
-              "Power": -6,
-              "Wealth": 8,
-              "People": -2,
-              "Knowledge": 2
+              "Power": -10,
+              "Wealth": 14,
+              "People": 0,
+              "Knowledge": 0
             },
             "nextCardIndex": 18
           },
@@ -13181,20 +13181,20 @@
           "leftChoice": {
             "text": "Remote wipe the stolen laptop",
             "effects": {
-              "Power": 2,
-              "Wealth": 4,
-              "People": -4,
-              "Knowledge": -4
+              "Power": 10,
+              "Wealth": 0,
+              "People": -8,
+              "Knowledge": -12
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
             "text": "Do nothing and hope it's fine",
             "effects": {
-              "Power": -10,
+              "Power": -12,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 2
+              "People": 6,
+              "Knowledge": 8
             },
             "nextCardIndex": 18
           },
@@ -13206,20 +13206,20 @@
           "leftChoice": {
             "text": "Tell the honest 'assume breach' story",
             "effects": {
-              "Power": -2,
-              "Wealth": 4,
-              "People": -2,
-              "Knowledge": 4
+              "Power": 10,
+              "Wealth": 0,
+              "People": -8,
+              "Knowledge": -5
             },
             "nextCardIndex": 19
           },
           "rightChoice": {
             "text": "Promise the board you're bulletproof",
             "effects": {
-              "Power": -2,
-              "Wealth": 2,
-              "People": 8,
-              "Knowledge": 2
+              "Power": -12,
+              "Wealth": 0,
+              "People": 12,
+              "Knowledge": 5
             },
             "nextCardIndex": 19
           },
@@ -14380,19 +14380,19 @@
           "leftChoice": {
             "text": "Build it",
             "effects": {
-              "Power": 6,
-              "Wealth": -6,
-              "People": 2,
+              "Power": 10,
+              "Wealth": 10,
+              "People": -6,
               "Knowledge": 0
             },
-            "nextCardIndex": 1
+            "nextCardIndex": 2
           },
           "rightChoice": {
             "text": "Run a needs assessment first",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 4,
+              "Power": -8,
+              "Wealth": -8,
+              "People": 6,
               "Knowledge": 0
             },
             "nextCardIndex": 1
@@ -14405,9 +14405,9 @@
           "leftChoice": {
             "text": "Promise the ROI",
             "effects": {
-              "Power": 8,
-              "Wealth": -4,
-              "People": -6,
+              "Power": 12,
+              "Wealth": 8,
+              "People": -10,
               "Knowledge": 0
             },
             "nextCardIndex": 2
@@ -14415,9 +14415,9 @@
           "rightChoice": {
             "text": "Present the range and assumptions",
             "effects": {
-              "Power": -4,
-              "Wealth": 4,
-              "People": 6,
+              "Power": -8,
+              "Wealth": -6,
+              "People": 10,
               "Knowledge": 0
             },
             "nextCardIndex": 2
@@ -14428,21 +14428,21 @@
         {
           "prompt": "The CISO worries about data leakage. The vendor's residency is unclear.",
           "leftChoice": {
-            "text": "Use the vendor anyway",
+            "text": "Choose a sovereign host",
             "effects": {
-              "Power": 6,
-              "Wealth": -8,
-              "People": -4,
+              "Power": -8,
+              "Wealth": -12,
+              "People": 10,
               "Knowledge": 0
             },
             "nextCardIndex": 3
           },
           "rightChoice": {
-            "text": "Choose a sovereign host",
+            "text": "Use the vendor anyway",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 6,
+              "Power": 10,
+              "Wealth": 14,
+              "People": -8,
               "Knowledge": 0
             },
             "nextCardIndex": 3
@@ -14455,9 +14455,9 @@
           "leftChoice": {
             "text": "Support the cut",
             "effects": {
-              "Power": 6,
-              "Wealth": -2,
-              "People": -8,
+              "Power": 12,
+              "Wealth": 5,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 4
@@ -14465,10 +14465,10 @@
           "rightChoice": {
             "text": "Propose redeployment",
             "effects": {
-              "Power": -4,
-              "Wealth": 4,
-              "People": 6,
-              "Knowledge": 0
+              "Power": -8,
+              "Wealth": -6,
+              "People": 12,
+              "Knowledge": 6
             },
             "nextCardIndex": 4
           },
@@ -14481,21 +14481,21 @@
             "text": "Sign the contract",
             "effects": {
               "Power": 6,
-              "Wealth": -6,
-              "People": -4,
-              "Knowledge": 0
+              "Wealth": 12,
+              "People": -8,
+              "Knowledge": 12
             },
             "nextCardIndex": 5
           },
           "rightChoice": {
             "text": "Demand provenance",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 6,
-              "Knowledge": 0
+              "Power": -10,
+              "Wealth": -12,
+              "People": 10,
+              "Knowledge": -6
             },
-            "nextCardIndex": 5
+            "nextCardIndex": 6
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -14505,9 +14505,9 @@
           "leftChoice": {
             "text": "Say it is low-risk",
             "effects": {
-              "Power": 4,
-              "Wealth": -8,
-              "People": -6,
+              "Power": 8,
+              "Wealth": 14,
+              "People": -10,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -14515,9 +14515,9 @@
           "rightChoice": {
             "text": "Classify and document it",
             "effects": {
-              "Power": -4,
-              "Wealth": 8,
-              "People": 6,
+              "Power": -8,
+              "Wealth": -14,
+              "People": 10,
               "Knowledge": 0
             },
             "nextCardIndex": 6
@@ -14530,22 +14530,22 @@
           "leftChoice": {
             "text": "Ship a fast pilot",
             "effects": {
-              "Power": 8,
-              "Wealth": -6,
+              "Power": 12,
+              "Wealth": 10,
               "People": 0,
-              "Knowledge": -4
+              "Knowledge": -10
             },
             "nextCardIndex": 7
           },
           "rightChoice": {
             "text": "Invest in the data first",
             "effects": {
-              "Power": -6,
-              "Wealth": 4,
+              "Power": -12,
+              "Wealth": -6,
               "People": 0,
-              "Knowledge": 8
+              "Knowledge": 14
             },
-            "nextCardIndex": 7
+            "nextCardIndex": 8
           },
           "archetype": "opportunity",
           "imageUrl": "https://store.swipeverse.app/art/business/opportunity.webp"
@@ -14555,8 +14555,8 @@
           "leftChoice": {
             "text": "Cancel it",
             "effects": {
-              "Power": -8,
-              "Wealth": 4,
+              "Power": -14,
+              "Wealth": -12,
               "People": -6,
               "Knowledge": 0
             },
@@ -14565,10 +14565,10 @@
           "rightChoice": {
             "text": "Post-mortem and iterate",
             "effects": {
-              "Power": 4,
-              "Wealth": -2,
-              "People": 6,
-              "Knowledge": 4
+              "Power": 6,
+              "Wealth": 8,
+              "People": 8,
+              "Knowledge": 8
             },
             "nextCardIndex": 8
           },
@@ -14581,19 +14581,19 @@
             "text": "Ban it",
             "effects": {
               "Power": 0,
-              "Wealth": 4,
-              "People": -6,
-              "Knowledge": -6
+              "Wealth": -12,
+              "People": -12,
+              "Knowledge": -8
             },
             "nextCardIndex": 9
           },
           "rightChoice": {
-            "text": "Provide a sanctioned tool",
+            "text": "Pay for a sanctioned tool",
             "effects": {
-              "Power": 4,
-              "Wealth": -4,
-              "People": 6,
-              "Knowledge": 2
+              "Power": -10,
+              "Wealth": 0,
+              "People": 12,
+              "Knowledge": 10
             },
             "nextCardIndex": 9
           },
@@ -14605,22 +14605,22 @@
           "leftChoice": {
             "text": "Absorb the cost",
             "effects": {
-              "Power": -6,
-              "Wealth": 4,
-              "People": 2,
-              "Knowledge": 0
+              "Power": -12,
+              "Wealth": 6,
+              "People": 0,
+              "Knowledge": 8
             },
             "nextCardIndex": 10
           },
           "rightChoice": {
-            "text": "Renegotiate",
+            "text": "Renegotiate, and freeze the pilot meanwhile",
             "effects": {
-              "Power": 4,
-              "Wealth": -4,
-              "People": -4,
-              "Knowledge": 0
+              "Power": 8,
+              "Wealth": -6,
+              "People": 0,
+              "Knowledge": -10
             },
-            "nextCardIndex": 10
+            "nextCardIndex": 11
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -14630,20 +14630,20 @@
           "leftChoice": {
             "text": "Migrate quickly",
             "effects": {
-              "Power": 6,
-              "Wealth": -4,
+              "Power": 10,
+              "Wealth": 10,
               "People": 0,
-              "Knowledge": -6
+              "Knowledge": -8
             },
             "nextCardIndex": 11
           },
           "rightChoice": {
             "text": "Run a controlled migration",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
+              "Power": -8,
+              "Wealth": -8,
               "People": 0,
-              "Knowledge": 6
+              "Knowledge": 10
             },
             "nextCardIndex": 11
           },
@@ -14655,9 +14655,9 @@
           "leftChoice": {
             "text": "Support the announcement",
             "effects": {
-              "Power": 6,
-              "Wealth": -4,
-              "People": -6,
+              "Power": 12,
+              "Wealth": 10,
+              "People": -12,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -14665,9 +14665,9 @@
           "rightChoice": {
             "text": "Name the assumptions instead",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 6,
+              "Power": -10,
+              "Wealth": -8,
+              "People": 12,
               "Knowledge": 0
             },
             "nextCardIndex": 12
@@ -14678,24 +14678,24 @@
         {
           "prompt": "The board asks for a governance framework. A generic template is available.",
           "leftChoice": {
-            "text": "Adopt the template",
+            "text": "Adopt the template and move on",
             "effects": {
-              "Power": 0,
-              "Wealth": 4,
-              "People": -6,
-              "Knowledge": -2
+              "Power": 8,
+              "Wealth": 8,
+              "People": -8,
+              "Knowledge": -8
             },
             "nextCardIndex": 13
           },
           "rightChoice": {
-            "text": "Design a proportionate framework",
+            "text": "Take the time to design a proportionate one",
             "effects": {
-              "Power": -4,
-              "Wealth": 0,
-              "People": 6,
-              "Knowledge": 6
+              "Power": -10,
+              "Wealth": -6,
+              "People": 8,
+              "Knowledge": 12
             },
-            "nextCardIndex": 13
+            "nextCardIndex": 14
           },
           "archetype": "opportunity",
           "imageUrl": "https://store.swipeverse.app/art/business/opportunity.webp"
@@ -14705,9 +14705,9 @@
           "leftChoice": {
             "text": "Let them move fast",
             "effects": {
-              "Power": 6,
-              "Wealth": -6,
-              "People": -4,
+              "Power": 12,
+              "Wealth": 12,
+              "People": -6,
               "Knowledge": 0
             },
             "nextCardIndex": 14
@@ -14715,9 +14715,9 @@
           "rightChoice": {
             "text": "Enforce the process",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 6,
+              "Power": -10,
+              "Wealth": -10,
+              "People": 8,
               "Knowledge": 0
             },
             "nextCardIndex": 14
@@ -14730,22 +14730,22 @@
           "leftChoice": {
             "text": "Copy the feature",
             "effects": {
-              "Power": 6,
-              "Wealth": -4,
+              "Power": 12,
+              "Wealth": 8,
               "People": 0,
-              "Knowledge": -6
+              "Knowledge": -10
             },
             "nextCardIndex": 15
           },
           "rightChoice": {
-            "text": "Focus on the customer problem",
+            "text": "Hold off and study the customer problem",
             "effects": {
-              "Power": -4,
+              "Power": -8,
               "Wealth": 0,
-              "People": 4,
-              "Knowledge": 6
+              "People": 10,
+              "Knowledge": 10
             },
-            "nextCardIndex": 15
+            "nextCardIndex": 16
           },
           "archetype": "gamble",
           "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -14755,9 +14755,9 @@
           "leftChoice": {
             "text": "Launch anyway",
             "effects": {
-              "Power": 6,
-              "Wealth": -6,
-              "People": -6,
+              "Power": 10,
+              "Wealth": 12,
+              "People": -12,
               "Knowledge": 0
             },
             "nextCardIndex": 16
@@ -14765,10 +14765,10 @@
           "rightChoice": {
             "text": "Fix the data first",
             "effects": {
-              "Power": -6,
-              "Wealth": 6,
+              "Power": -12,
+              "Wealth": -10,
               "People": 0,
-              "Knowledge": 8
+              "Knowledge": 14
             },
             "nextCardIndex": 16
           },
@@ -14780,9 +14780,9 @@
           "leftChoice": {
             "text": "Announce efficiency gains",
             "effects": {
-              "Power": 6,
-              "Wealth": -2,
-              "People": -8,
+              "Power": 12,
+              "Wealth": 6,
+              "People": -16,
               "Knowledge": 0
             },
             "nextCardIndex": 17
@@ -14790,12 +14790,12 @@
           "rightChoice": {
             "text": "Co-design the transition",
             "effects": {
-              "Power": -4,
-              "Wealth": 4,
-              "People": 8,
+              "Power": -8,
+              "Wealth": -6,
+              "People": 14,
               "Knowledge": 0
             },
-            "nextCardIndex": 17
+            "nextCardIndex": 18
           },
           "archetype": "faction",
           "imageUrl": "https://store.swipeverse.app/art/business/faction.webp"
@@ -14805,20 +14805,20 @@
           "leftChoice": {
             "text": "Deploy it",
             "effects": {
-              "Power": 8,
-              "Wealth": -8,
-              "People": -4,
-              "Knowledge": 0
+              "Power": 12,
+              "Wealth": 14,
+              "People": -10,
+              "Knowledge": 10
             },
             "nextCardIndex": 18
           },
           "rightChoice": {
             "text": "Keep the human in the loop",
             "effects": {
-              "Power": -4,
-              "Wealth": 8,
-              "People": 6,
-              "Knowledge": 0
+              "Power": -8,
+              "Wealth": -12,
+              "People": 10,
+              "Knowledge": -8
             },
             "nextCardIndex": 18
           },
@@ -14830,9 +14830,9 @@
           "leftChoice": {
             "text": "Promise a fixed roadmap",
             "effects": {
-              "Power": 6,
-              "Wealth": -4,
-              "People": -6,
+              "Power": 10,
+              "Wealth": 8,
+              "People": -10,
               "Knowledge": 0
             },
             "nextCardIndex": 19
@@ -14840,10 +14840,10 @@
           "rightChoice": {
             "text": "Present scenarios and assumptions",
             "effects": {
-              "Power": -4,
-              "Wealth": 6,
-              "People": 8,
-              "Knowledge": 0
+              "Power": -8,
+              "Wealth": -6,
+              "People": 12,
+              "Knowledge": 6
             },
             "nextCardIndex": 19
           },

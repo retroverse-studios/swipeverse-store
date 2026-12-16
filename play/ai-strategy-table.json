@@ -34,19 +34,19 @@
         "leftChoice": {
           "text": "Build it",
           "effects": {
-            "Power": 6,
-            "Wealth": -6,
-            "People": 2,
+            "Power": 10,
+            "Wealth": 10,
+            "People": -6,
             "Knowledge": 0
           },
-          "nextCardIndex": 1
+          "nextCardIndex": 2
         },
         "rightChoice": {
           "text": "Run a needs assessment first",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 4,
+            "Power": -8,
+            "Wealth": -8,
+            "People": 6,
             "Knowledge": 0
           },
           "nextCardIndex": 1
@@ -59,9 +59,9 @@
         "leftChoice": {
           "text": "Promise the ROI",
           "effects": {
-            "Power": 8,
-            "Wealth": -4,
-            "People": -6,
+            "Power": 12,
+            "Wealth": 8,
+            "People": -10,
             "Knowledge": 0
           },
           "nextCardIndex": 2
@@ -69,9 +69,9 @@
         "rightChoice": {
           "text": "Present the range and assumptions",
           "effects": {
-            "Power": -4,
-            "Wealth": 4,
-            "People": 6,
+            "Power": -8,
+            "Wealth": -6,
+            "People": 10,
             "Knowledge": 0
           },
           "nextCardIndex": 2
@@ -82,21 +82,21 @@
       {
         "prompt": "The CISO worries about data leakage. The vendor's residency is unclear.",
         "leftChoice": {
-          "text": "Use the vendor anyway",
+          "text": "Choose a sovereign host",
           "effects": {
-            "Power": 6,
-            "Wealth": -8,
-            "People": -4,
+            "Power": -8,
+            "Wealth": -12,
+            "People": 10,
             "Knowledge": 0
           },
           "nextCardIndex": 3
         },
         "rightChoice": {
-          "text": "Choose a sovereign host",
+          "text": "Use the vendor anyway",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 6,
+            "Power": 10,
+            "Wealth": 14,
+            "People": -8,
             "Knowledge": 0
           },
           "nextCardIndex": 3
@@ -109,9 +109,9 @@
         "leftChoice": {
           "text": "Support the cut",
           "effects": {
-            "Power": 6,
-            "Wealth": -2,
-            "People": -8,
+            "Power": 12,
+            "Wealth": 5,
+            "People": -16,
             "Knowledge": 0
           },
           "nextCardIndex": 4
@@ -119,10 +119,10 @@
         "rightChoice": {
           "text": "Propose redeployment",
           "effects": {
-            "Power": -4,
-            "Wealth": 4,
-            "People": 6,
-            "Knowledge": 0
+            "Power": -8,
+            "Wealth": -6,
+            "People": 12,
+            "Knowledge": 6
           },
           "nextCardIndex": 4
         },
@@ -135,21 +135,21 @@
           "text": "Sign the contract",
           "effects": {
             "Power": 6,
-            "Wealth": -6,
-            "People": -4,
-            "Knowledge": 0
+            "Wealth": 12,
+            "People": -8,
+            "Knowledge": 12
           },
           "nextCardIndex": 5
         },
         "rightChoice": {
           "text": "Demand provenance",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 6,
-            "Knowledge": 0
+            "Power": -10,
+            "Wealth": -12,
+            "People": 10,
+            "Knowledge": -6
           },
-          "nextCardIndex": 5
+          "nextCardIndex": 6
         },
         "archetype": "gamble",
         "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -159,9 +159,9 @@
         "leftChoice": {
           "text": "Say it is low-risk",
           "effects": {
-            "Power": 4,
-            "Wealth": -8,
-            "People": -6,
+            "Power": 8,
+            "Wealth": 14,
+            "People": -10,
             "Knowledge": 0
           },
           "nextCardIndex": 6
@@ -169,9 +169,9 @@
         "rightChoice": {
           "text": "Classify and document it",
           "effects": {
-            "Power": -4,
-            "Wealth": 8,
-            "People": 6,
+            "Power": -8,
+            "Wealth": -14,
+            "People": 10,
             "Knowledge": 0
           },
           "nextCardIndex": 6
@@ -184,22 +184,22 @@
         "leftChoice": {
           "text": "Ship a fast pilot",
           "effects": {
-            "Power": 8,
-            "Wealth": -6,
+            "Power": 12,
+            "Wealth": 10,
             "People": 0,
-            "Knowledge": -4
+            "Knowledge": -10
           },
           "nextCardIndex": 7
         },
         "rightChoice": {
           "text": "Invest in the data first",
           "effects": {
-            "Power": -6,
-            "Wealth": 4,
+            "Power": -12,
+            "Wealth": -6,
             "People": 0,
-            "Knowledge": 8
+            "Knowledge": 14
           },
-          "nextCardIndex": 7
+          "nextCardIndex": 8
         },
         "archetype": "opportunity",
         "imageUrl": "https://store.swipeverse.app/art/business/opportunity.webp"
@@ -209,8 +209,8 @@
         "leftChoice": {
           "text": "Cancel it",
           "effects": {
-            "Power": -8,
-            "Wealth": 4,
+            "Power": -14,
+            "Wealth": -12,
             "People": -6,
             "Knowledge": 0
           },
@@ -219,10 +219,10 @@
         "rightChoice": {
           "text": "Post-mortem and iterate",
           "effects": {
-            "Power": 4,
-            "Wealth": -2,
-            "People": 6,
-            "Knowledge": 4
+            "Power": 6,
+            "Wealth": 8,
+            "People": 8,
+            "Knowledge": 8
           },
           "nextCardIndex": 8
         },
@@ -235,19 +235,19 @@
           "text": "Ban it",
           "effects": {
             "Power": 0,
-            "Wealth": 4,
-            "People": -6,
-            "Knowledge": -6
+            "Wealth": -12,
+            "People": -12,
+            "Knowledge": -8
           },
           "nextCardIndex": 9
         },
         "rightChoice": {
-          "text": "Provide a sanctioned tool",
+          "text": "Pay for a sanctioned tool",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": 6,
-            "Knowledge": 2
+            "Power": -10,
+            "Wealth": 0,
+            "People": 12,
+            "Knowledge": 10
           },
           "nextCardIndex": 9
         },
@@ -259,22 +259,22 @@
         "leftChoice": {
           "text": "Absorb the cost",
           "effects": {
-            "Power": -6,
-            "Wealth": 4,
-            "People": 2,
-            "Knowledge": 0
+            "Power": -12,
+            "Wealth": 6,
+            "People": 0,
+            "Knowledge": 8
           },
           "nextCardIndex": 10
         },
         "rightChoice": {
-          "text": "Renegotiate",
+          "text": "Renegotiate, and freeze the pilot meanwhile",
           "effects": {
-            "Power": 4,
-            "Wealth": -4,
-            "People": -4,
-            "Knowledge": 0
+            "Power": 8,
+            "Wealth": -6,
+            "People": 0,
+            "Knowledge": -10
           },
-          "nextCardIndex": 10
+          "nextCardIndex": 11
         },
         "archetype": "gamble",
         "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -284,20 +284,20 @@
         "leftChoice": {
           "text": "Migrate quickly",
           "effects": {
-            "Power": 6,
-            "Wealth": -4,
+            "Power": 10,
+            "Wealth": 10,
             "People": 0,
-            "Knowledge": -6
+            "Knowledge": -8
           },
           "nextCardIndex": 11
         },
         "rightChoice": {
           "text": "Run a controlled migration",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
+            "Power": -8,
+            "Wealth": -8,
             "People": 0,
-            "Knowledge": 6
+            "Knowledge": 10
           },
           "nextCardIndex": 11
         },
@@ -309,9 +309,9 @@
         "leftChoice": {
           "text": "Support the announcement",
           "effects": {
-            "Power": 6,
-            "Wealth": -4,
-            "People": -6,
+            "Power": 12,
+            "Wealth": 10,
+            "People": -12,
             "Knowledge": 0
           },
           "nextCardIndex": 12
@@ -319,9 +319,9 @@
         "rightChoice": {
           "text": "Name the assumptions instead",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 6,
+            "Power": -10,
+            "Wealth": -8,
+            "People": 12,
             "Knowledge": 0
           },
           "nextCardIndex": 12
@@ -332,24 +332,24 @@
       {
         "prompt": "The board asks for a governance framework. A generic template is available.",
         "leftChoice": {
-          "text": "Adopt the template",
+          "text": "Adopt the template and move on",
           "effects": {
-            "Power": 0,
-            "Wealth": 4,
-            "People": -6,
-            "Knowledge": -2
+            "Power": 8,
+            "Wealth": 8,
+            "People": -8,
+            "Knowledge": -8
           },
           "nextCardIndex": 13
         },
         "rightChoice": {
-          "text": "Design a proportionate framework",
+          "text": "Take the time to design a proportionate one",
           "effects": {
-            "Power": -4,
-            "Wealth": 0,
-            "People": 6,
-            "Knowledge": 6
+            "Power": -10,
+            "Wealth": -6,
+            "People": 8,
+            "Knowledge": 12
           },
-          "nextCardIndex": 13
+          "nextCardIndex": 14
         },
         "archetype": "opportunity",
         "imageUrl": "https://store.swipeverse.app/art/business/opportunity.webp"
@@ -359,9 +359,9 @@
         "leftChoice": {
           "text": "Let them move fast",
           "effects": {
-            "Power": 6,
-            "Wealth": -6,
-            "People": -4,
+            "Power": 12,
+            "Wealth": 12,
+            "People": -6,
             "Knowledge": 0
           },
           "nextCardIndex": 14
@@ -369,9 +369,9 @@
         "rightChoice": {
           "text": "Enforce the process",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 6,
+            "Power": -10,
+            "Wealth": -10,
+            "People": 8,
             "Knowledge": 0
           },
           "nextCardIndex": 14
@@ -384,22 +384,22 @@
         "leftChoice": {
           "text": "Copy the feature",
           "effects": {
-            "Power": 6,
-            "Wealth": -4,
+            "Power": 12,
+            "Wealth": 8,
             "People": 0,
-            "Knowledge": -6
+            "Knowledge": -10
           },
           "nextCardIndex": 15
         },
         "rightChoice": {
-          "text": "Focus on the customer problem",
+          "text": "Hold off and study the customer problem",
           "effects": {
-            "Power": -4,
+            "Power": -8,
             "Wealth": 0,
-            "People": 4,
-            "Knowledge": 6
+            "People": 10,
+            "Knowledge": 10
           },
-          "nextCardIndex": 15
+          "nextCardIndex": 16
         },
         "archetype": "gamble",
         "imageUrl": "https://store.swipeverse.app/art/business/gamble.webp"
@@ -409,9 +409,9 @@
         "leftChoice": {
           "text": "Launch anyway",
           "effects": {
-            "Power": 6,
-            "Wealth": -6,
-            "People": -6,
+            "Power": 10,
+            "Wealth": 12,
+            "People": -12,
             "Knowledge": 0
           },
           "nextCardIndex": 16
@@ -419,10 +419,10 @@
         "rightChoice": {
           "text": "Fix the data first",
           "effects": {
-            "Power": -6,
-            "Wealth": 6,
+            "Power": -12,
+            "Wealth": -10,
             "People": 0,
-            "Knowledge": 8
+            "Knowledge": 14
           },
           "nextCardIndex": 16
         },
@@ -434,9 +434,9 @@
         "leftChoice": {
           "text": "Announce efficiency gains",
           "effects": {
-            "Power": 6,
-            "Wealth": -2,
-            "People": -8,
+            "Power": 12,
+            "Wealth": 6,
+            "People": -16,
             "Knowledge": 0
           },
           "nextCardIndex": 17
@@ -444,12 +444,12 @@
         "rightChoice": {
           "text": "Co-design the transition",
           "effects": {
-            "Power": -4,
-            "Wealth": 4,
-            "People": 8,
+            "Power": -8,
+            "Wealth": -6,
+            "People": 14,
             "Knowledge": 0
           },
-          "nextCardIndex": 17
+          "nextCardIndex": 18
         },
         "archetype": "faction",
         "imageUrl": "https://store.swipeverse.app/art/business/faction.webp"
@@ -459,20 +459,20 @@
         "leftChoice": {
           "text": "Deploy it",
           "effects": {
-            "Power": 8,
-            "Wealth": -8,
-            "People": -4,
-            "Knowledge": 0
+            "Power": 12,
+            "Wealth": 14,
+            "People": -10,
+            "Knowledge": 10
           },
           "nextCardIndex": 18
         },
         "rightChoice": {
           "text": "Keep the human in the loop",
           "effects": {
-            "Power": -4,
-            "Wealth": 8,
-            "People": 6,
-            "Knowledge": 0
+            "Power": -8,
+            "Wealth": -12,
+            "People": 10,
+            "Knowledge": -8
           },
           "nextCardIndex": 18
         },
@@ -484,9 +484,9 @@
         "leftChoice": {
           "text": "Promise a fixed roadmap",
           "effects": {
-            "Power": 6,
-            "Wealth": -4,
-            "People": -6,
+            "Power": 10,
+            "Wealth": 8,
+            "People": -10,
             "Knowledge": 0
           },
           "nextCardIndex": 19
@@ -494,10 +494,10 @@
         "rightChoice": {
           "text": "Present scenarios and assumptions",
           "effects": {
-            "Power": -4,
-            "Wealth": 6,
-            "People": 8,
-            "Knowledge": 0
+            "Power": -8,
+            "Wealth": -6,
+            "People": 12,
+            "Knowledge": 6
           },
           "nextCardIndex": 19
         },
