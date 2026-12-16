@@ -90,6 +90,18 @@ Checks structure (card shape, stat effects within ±50, branch jumps in range)
 and content policy (no external URLs except allowlisted image hosts, size
 limits). The same checks run in CI on every PR.
 
+CI also runs the deck tester, which lives in the
+[app repo](https://github.com/retroverse-studios/swipeverse/blob/main/quality/README.md).
+It plays every deck as several kinds of player, and fails one that cannot be won,
+cannot be lost, or is far too easy or harsh. With the two repos side by side:
+
+```bash
+node ../swipeverse/scripts/test-decks.mjs catalog/decks.json catalog/realities.json --known quality/known.json
+```
+
+`quality/known.json` lists decks released before the tester that still fail. A deck
+comes off the list when it is fixed. A gentle teaching deck may go on it, with the reason.
+
 ## How it is made
 
 The store is part of SwipeVerse, which Michael Borck directs. Generative AI models were used all through its development, for brainstorming, for trying out versions, and for writing most of the code, the catalogue entries and the text. He reviews and approves what is published.

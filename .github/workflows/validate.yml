@@ -2,7 +2,7 @@ name: Validate catalog
 
 on:
   pull_request:
-    paths: ["catalog/**", "scripts/**"]
+    paths: ["catalog/**", "scripts/**", "quality/**"]
   push:
     branches: [main]
 
@@ -13,5 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: node scripts/validate.mjs
+      # The deck tester lives with the app, so both always play by the same rules.
+      - uses: actions/checkout@v4
+        with:
+          repository: retroverse-studios/swipeverse
+          path: swipeverse
+      - name: Test the decks
+        run: node swipeverse/scripts/test-decks.mjs catalog/decks.json catalog/realities.json --known quality/known.json --detail

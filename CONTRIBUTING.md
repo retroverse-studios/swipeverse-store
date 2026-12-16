@@ -70,6 +70,13 @@ Automated checks (CI will reject):
   hosts (currently `images.unsplash.com`).
 - Size limits: decks ≤ 50 cards, prompts ≤ 500 chars, catalog entries ≤ 100 KB.
 
+- **The deck tester must pass.** Press **⚖ Analyze** in the editor first; CI runs
+  the same test. A deck fails if it cannot be won or lost at some difficulty, or
+  if swiping at random wins more than 90% or less than 3% of games at Standard.
+  The rest of what it says is advice, and worth taking: the best answer should
+  depend on how the bars stand, and the two answers should not always lead to
+  the same card.
+
 Human review (maintainer judgment, no appeals process — this is a curated
 store):
 
